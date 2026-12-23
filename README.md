@@ -4,6 +4,12 @@ Skill en español para trabajar con **Revit 2025 en Windows** desde **Codex** o 
 
 **Versión 1.3** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.3/revit-arquitectura-nicaragua-v1.3.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
+## Cómo se vería una vivienda
+
+![Vista 3D seccionada de una vivienda de un piso y visualización de su fachada terminada](docs/images/vivienda-modelo-y-fachada.png)
+
+*Ilustración generada para este README. A la izquierda, una vista 3D seccionada para revisar muros, vanos y distribución. A la derecha, una visualización de cómo podría verse la vivienda terminada. La edición BIM ocurre en Revit y la presentación fotorrealista requiere un flujo de renderizado aparte.*
+
 ## Empieza aquí
 
 1. **Instala la skill** en [Codex](#instalación-en-codex), [Claude Desktop o Cowork](#instalación-en-claude-desktop-y-cowork) o [Claude Code](#instalación-en-claude-code).
@@ -136,6 +142,10 @@ Comprueba el valor en **Propiedades → Comentarios** de la puerta. Para deshace
 
 ### Columnas, pedestales y zapatas
 
+![Corte isométrico del terreno con una columna que apoya sobre un pedestal y una zapata aislada](docs/images/encuentro-columna-pedestal-zapata.png)
+
+*Ilustración conceptual generada para mostrar los dos encuentros que se comprueban en el modelo. Las cotas, dimensiones y detalles de una obra se toman del diseño estructural aprobado.*
+
 > Usa el plano estructural aprobado y la plantilla actual. Revisa cada apoyo por eje y nivel. Muéstrame en corte dónde queda una columna suspendida, desplazada o sin apoyo definido. Corrige solo los encuentros con cotas y detalles suficientes. Dame los IDs de los elementos verificados y los pendientes.
 
 **Cómo comprobarlo.** En planta, coteja el eje y la posición del apoyo. En corte, comprueba que la base de la columna llegue a la cara de apoyo indicada. Si hay pedestal, revisa columna–pedestal y pedestal–zapata. Una limpieza gráfica de la unión puede cambiar cómo se ve el encuentro. La revisión geométrica y la aprobación estructural son comprobaciones distintas. [Flujo de cimentación](revit-arquitectura-nicaragua/references/estructura-y-cimentacion.md)
@@ -162,6 +172,7 @@ Comprueba el valor en **Propiedades → Comentarios** de la puerta. Para deshace
 
 ```text
 README.md
+docs/images/                Ilustraciones del README
 revit-arquitectura-nicaragua/
 ├── SKILL.md
 └── references/
