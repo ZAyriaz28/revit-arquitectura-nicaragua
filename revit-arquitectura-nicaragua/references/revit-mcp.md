@@ -1,40 +1,27 @@
-# Operación con Revit 2025 y MCP
+# Operación con revit-local y Revit 2027
 
-## Identifica el modelo y lo que el conector permite
+Usa `revit-local` como conector de consulta. Corresponde al paquete `revit-mcp-2027.zip`, versión 0.1.0. El servidor usa Node.js y MCP por entrada y salida estándar. El complemento RevitLocal atiende las consultas en Revit 2027. El conector es de solo lectura, independientemente de que el documento permita edición.
 
-Usa el catálogo disponible en la sesión. BIM MCP Connect y Model MCP usan nombres y argumentos distintos. Empieza con una lectura útil que confirme la conexión y, si devuelve identidad suficiente, el documento. En Model MCP, cuando esté disponible, `revit_document_info` puede cumplir ambas funciones. Usa `revit_ping` para diagnosticar problemas de comunicación. Un estado «configurado» solo confirma el registro del conector.
+## Comprueba la conexión y el documento activo
 
-- Identifica documento, versión, fase, nivel y vista según corresponda. Determina qué es nativo, qué es vínculo y qué es una familia abierta. Si varios archivos o instancias podrían coincidir, resuelve el objetivo antes de escribir. Tras un cambio de documento, verifica nuevamente.
-- Constata si hay permisos de escritura o un modo de solo lectura activo. Conserva los permisos establecidos. Si una capacidad falta, ofrece o ejecuta la parte viable de la tarea con las herramientas disponibles. Con PDF, IFC o capturas puedes revisar lo visible y proponer cambios para el RVT con su evidencia.
-- Para modelar una vivienda, revisa si el catálogo puede crear las categorías que requiere el alcance y gestionar una vista 3D. Si falta alguna herramienta de creación, completa los elementos que sí admite y enumera las categorías pendientes. Las líneas pueden servir de guía para una operación posterior.
-- Usa el esquema y las unidades de la herramienta. Revit puede manejar internamente longitudes en pies y mostrar unidades métricas en el proyecto. Convierte solo cuando la herramienta lo requiera y coteja con una distancia conocida para operaciones geométricas. Para el lote, distingue coordenadas internas, de proyecto y compartidas, así como norte de proyecto y norte verdadero.
+1. Busca `revit-local` en el catálogo de la sesión y llama a `project_info` con argumentos vacíos. Confirma la conexión al proyecto cuando devuelva el título del documento, la versión y la vista activa. Contrasta esos datos con el encargo antes de trabajar.
+2. Si la herramienta no aparece, comprueba el registro con `codex mcp get revit-local`. Si el servidor local está disponible, puedes probar `initialize`, `tools/list` y `tools/call` con `project_info` por su transporte estándar. Los dos primeros comprueban el servidor y su catálogo. La llamada a `project_info` comprueba el puente y el documento activo.
+3. Si falla la llamada, distingue entre servidor ausente, complemento inaccesible, Revit ocupado y falta de documento activo según la evidencia. Comprueba si Revit 2027 está en ejecución y si el complemento registrado corresponde a esa versión. El paquete documenta en su README cómo instalar y registrar ambos componentes. Ejecuta la instalación cuando forme parte del encargo.
+4. Tras un cambio de documento, vuelve a llamar a `project_info`. Para encargos sobre la selección, consulta `selection` en el momento de trabajar.
 
-## Agrupa lecturas y conserva su alcance
+## Consulta lo necesario
 
-- Filtra por vista, nivel, categoría o IDs según la tarea. Usa consultas agrupadas si el MCP las ofrece y el resultado conserva los campos necesarios. Para recuentos usa una agregación del alcance completo cuando esté disponible. Para un listado completo, procesa las páginas restantes o informa el límite; una muestra sirve para validar el método.
-- Reutiliza lo leído del mismo documento mientras siga vigente. Vuelve a consultar los datos que puedan haber cambiado por una edición, un cambio de modelo, fase, vista o selección, una desconexión o una modificación externa conocida. Si el objetivo depende de la selección actual, compruébala al iniciar el encargo.
-- Puedes ejecutar lecturas independientes en paralelo si el conector lo admite y no dependen de un estado mutable que compartan. Si el servidor serializa las operaciones de Revit, usa sus consultas agrupadas o envíalas de forma secuencial. Mantén las escrituras en orden y la verificación después de que termine la edición.
-
-## Escribe cambios acotados
-
-1. Resuelve el objetivo a elementos identificables. Lee IDs, valores, tipo o instancia, anfitrión, restricciones, fase, opción de diseño, vínculo o grupo según el caso. Cambiar un tipo puede afectar todas sus instancias. Si solo se debe variar una parte, evalúa qué instancias cambiar y si se necesita duplicar el tipo.
-2. Prefiere herramientas específicas del MCP. Si existe vista previa o simulación, úsala para geometría, filtros que seleccionan muchos elementos o cambios con dependencias. Antes de un lote, muestra regla, alcance, recuento y una muestra. Conserva IDs e identifica qué efectos se pueden deshacer.
-3. Ejecuta en grupos revisables. En modelos colaborativos, respeta la propiedad de elementos y el estado de edición. Ante un corte o una respuesta ambigua, vuelve a leer el estado por ID antes de repetir la llamada. Registra resultados parciales y envía solo lo que siga pendiente.
-4. Verifica con una nueva lectura centrada en los elementos modificados. Agrupa la comprobación por IDs si está disponible y coteja el conjunto esperado con el verificado. Para geometría, revisa una planta y un corte o vista 3D si el MCP lo admite. Para parámetros, contrasta valor y alcance por ID. Para vistas y láminas, comprueba nombres, presentación, escala y ubicación. Reporta diferencias, avisos y elementos omitidos o no verificables.
-
-Si la vista 3D queda vacía pero los elementos existen, comprueba primero la visibilidad de categorías, los filtros, la fase, la opción de diseño, el aislamiento temporal, la caja de sección y el encuadre. Usa una vista de trabajo si la vista de entrega tiene restricciones. Antes de intentar crear elementos otra vez, confirma por categoría e ID si ya existen.
-
-## Nivel de operación según el encargo
-
-| Encargo | Alcance |
+| Herramienta | Datos y alcance |
 | --- | --- |
-| Consulta, diagnóstico o expediente preliminar | Lee modelo y documentos. Describe alcance de consulta, filtros y faltantes. |
-| Edición puntual especificada | Lee, ejecuta la edición solicitada y comprueba. |
-| Cambios masivos, borrados, vínculos o coordenadas | Previsualiza el conjunto y el impacto antes de aplicar. |
-| Estructura, rutas de evacuación, sistemas de incendio o redes críticas | Modela cambios que cuenten con criterio técnico confirmado. Puedes medir, señalar conflictos y preparar opciones de coordinación. |
+| `project_info` | Título, versión, vista activa e indicador de solo lectura del documento. |
+| `levels` | IDs, nombres y elevaciones en milímetros, ordenados por elevación. |
+| `selection` | ID, nombre y categoría de los elementos seleccionados. |
+| `elements` | ID, nombre y categoría de instancias del documento activo. Requiere `category` con el nombre localizado que muestra Revit. La consulta abarca el documento y carece de filtro por vista o nivel. |
 
-## Documentación de los conectores y ejemplos públicos
+`levels`, `selection` y `elements` admiten `limit` entre 1 y 1000, con 100 por defecto. El servidor carece de paginación y de recuentos totales. Si la respuesta alcanza el límite, indica que la lista puede estar truncada. Ejecuta las consultas de forma secuencial, ya que el puente atiende una conexión a la vez.
 
-- [BIM MCP Connect, documentación del proveedor en Autodesk App Store](https://apps.autodesk.com/RVT/en/Detail/HelpDoc?appId=2797249627696513000&appLang=en&mode=preview&os=Win64).
-- [Model MCP para Revit, instalación, conexión y modo de lectura](https://github.com/sharafutdinovdi/revit-model-mcp/blob/main/docs/install.md).
-- Referencias consultadas para diseñar este flujo: [Revit Model Coordinator](https://raw.githubusercontent.com/sharafutdinovdi/revit-model-mcp/main/skills/revit-model-coordinator/SKILL.md) y [Nonica Revit MCP Skill](https://github.com/ProfRino/Nonica-Revit-MCP-Skill). Son ejemplos de otros proyectos. Esta skill usa el catálogo de la sesión y funciona sin cargarlos.
+## Modela y verifica con el acceso disponible
+
+- Para crear o editar elementos, consultar propiedades detalladas, medir la geometría, cambiar vistas o capturar una vista 3D, usa una vía de Revit autorizada y disponible que admita la operación. Si solo cuentas con `revit-local`, avanza con las consultas que ofrece y documenta qué queda pendiente. También puedes revisar planos, IFC o capturas aportadas para el encargo.
+- Antes de editar, identifica el documento y los elementos objetivo. Comprueba si el cambio afecta a una instancia, a un tipo compartido o a un vínculo. Para cambios amplios, documenta alcance e impacto antes de escribir. Si una operación se interrumpe, revisa el estado antes de reintentar.
+- Verifica cada resultado con datos que acrediten el cambio. Usa IDs de `revit-local` para comprobar la presencia de elementos cuando corresponda. Comprueba parámetros, dimensiones y geometría con la vía que pueda leerlos. Para una vivienda modelada, comprueba las categorías creadas y revisa el volumen en una vista 3D.
