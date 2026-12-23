@@ -4,11 +4,13 @@ Skill en español para trabajar con **Revit 2027 en Windows** desde **Codex** o 
 
 **Versión 1.6** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.6/revit-arquitectura-nicaragua-v1.6.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
-## Cómo se vería una vivienda
+## Ejemplo de vivienda de dos plantas
 
-![Vista 3D seccionada de una vivienda de un piso y visualización de su fachada terminada](docs/images/vivienda-modelo-y-fachada.png)
+Anteproyecto para un lote de 10 × 20 m. Las dos vistas corresponden al mismo modelo IFC en modo sombreado de Open IFC Viewer.
 
-*Ilustración generada para este README. A la izquierda, una vista 3D seccionada para revisar muros, vanos y distribución. A la derecha, una visualización de cómo podría verse la vivienda terminada. La edición BIM ocurre en Revit y la presentación fotorrealista requiere un flujo de renderizado aparte.*
+![Vista de tres cuartos del acceso y la fachada de la vivienda](docs/images/vivienda-modelo-y-fachada.png)
+
+![Vista posterior de la vivienda con salida al patio](docs/images/vivienda-10x20-patio.png)
 
 ## Empieza aquí
 
