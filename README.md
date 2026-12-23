@@ -44,6 +44,29 @@ Para trabajar con el modelo, el asistente agrupa consultas compatibles y reutili
 
 ## Instalación en Codex
 
+### Opción rápida con PowerShell en Windows
+
+Abre **Windows PowerShell** en la computadora donde usarás Codex. Pega este bloque completo y presiona **Enter**. Descarga la versión 1.4 desde GitHub y la descomprime en la carpeta de skills de tu usuario. Puedes ejecutarlo desde cualquier directorio.
+
+```powershell
+$skills = Join-Path $env:USERPROFILE '.agents\skills'
+$destino = Join-Path $skills 'revit-arquitectura-nicaragua'
+
+if (Test-Path -LiteralPath $destino) {
+    Write-Host "La skill ya está instalada en $destino"
+} else {
+    $zip = Join-Path $env:TEMP 'revit-arquitectura-nicaragua-v1.4.zip'
+    $url = 'https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.4/revit-arquitectura-nicaragua-v1.4.zip'
+    Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing -ErrorAction Stop
+    Expand-Archive -LiteralPath $zip -DestinationPath $skills -ErrorAction Stop
+    Write-Host "Skill instalada en $destino"
+}
+```
+
+Cuando termine, abre un chat nuevo de **Codex** y escribe `$revit-arquitectura-nicaragua` en el cuadro de mensaje. Si no aparece, reinicia Codex. Para acceder al modelo abierto, configura también el [MCP de Revit](#conecta-el-mcp-a-revit-2025).
+
+### Opción manual con el ZIP
+
 1. Descarga el ZIP de la versión actual y descomprímelo. Obtendrás la carpeta `revit-arquitectura-nicaragua` con `SKILL.md` y `references/`.
 2. Copia **la carpeta completa** en una de estas ubicaciones. Si ya tienes una versión, reemplaza su carpeta en la misma ubicación para que aparezca una sola vez.
 
@@ -54,14 +77,6 @@ Para trabajar con el modelo, el asistente agrupa consultas compatibles y reutili
 
 3. Abre una sesión nueva de Codex. Escribe `$revit-arquitectura-nicaragua` o búscala en el selector de skills. Si la instalaste dentro de un proyecto, abre la sesión en ese proyecto.
 4. Para operar en vivo, registra el [MCP de Revit](#conecta-el-mcp-a-revit-2025) en Codex y realiza la [prueba de lectura](#primera-prueba-con-tu-modelo).
-
-Puedes copiar la carpeta desde PowerShell. Ejecuta esto **desde la carpeta en la que descomprimiste el ZIP**, con `revit-arquitectura-nicaragua` visible como subcarpeta:
-
-```powershell
-$codexSkillsDir = Join-Path $env:USERPROFILE '.agents\skills'
-New-Item -ItemType Directory -Path $codexSkillsDir -Force | Out-Null
-Copy-Item -LiteralPath '.\revit-arquitectura-nicaragua' -Destination $codexSkillsDir -Recurse -Force
-```
 
 [Documentación de skills de Codex](https://developers.openai.com/codex/skills/)
 
