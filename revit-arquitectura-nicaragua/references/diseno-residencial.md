@@ -2,6 +2,15 @@
 
 Usa esta guía para diseñar una vivienda de dos plantas o corregir su distribución, fachada, escalera o vanos. Conserva los recursos de la plantilla del equipo y aplica el alcance pedido. Si la tarea se limita a un vano o una fachada, revisa solo los elementos y vistas ligados a ese cambio.
 
+## Revisa la distribución a partir del proyecto actual
+
+1. En un encargo en curso, identifica la revisión vigente del RVT o IFC, sus plantas, referencias y acuerdos del usuario. Trabaja desde sus vistas. Toma esa revisión como base y conserva las decisiones aceptadas de implantación, niveles, escalera, fachada, vanos y ambientes. Si las láminas disponibles pertenecen a una revisión anterior, contrasta las geometrías antes de medir o trasladar cambios.
+2. Levanta un diagnóstico breve sobre la planta existente. Traza los recorridos desde el acceso y desde el desembarco de la escalera hasta dormitorios, baño, cocina, patio o balcón según el alcance. Identifica si una visita debe cruzar una zona privada, si una puerta desemboca sobre un peldaño, si se bloquea un paso al abrir una hoja o cajón, o si la circulación consume área que necesita el ambiente. Comprueba si cada recinto es accesible desde la circulación que corresponde a su uso.
+3. Dibuja a escala muebles y aparatos representativos y mide claros entre caras terminadas. Comprueba funcionamiento de camas y armarios, sillas en uso, superficies de trabajo, acceso a lavaderos y apertura de aparatos. Revisa luz, ventilación y privacidad de cada ambiente afectado, y contrasta las ventanas con fachada y mobiliario. En dos niveles coordina ambos trazados, el corte de escalera y la relación vertical de las áreas húmedas.
+4. Para cada problema comprobado, indica ubicación, evidencia, ajuste y efecto en vistas relacionadas. Considera primero cambios de posición de muebles, mano o posición de puerta y ajustes de tabique antes de plantear traslados mayores. Si dos ajustes puntuales son viables, compáralos por recorrido, uso y alcance de intervención. Mantén las decisiones previas como restricciones de trabajo. Un cambio de programa, traslado de escalera o intervención en geometría aprobada requiere que sea parte del encargo.
+5. Ejecuta los ajustes solicitados con acceso de edición. Tras el cambio, verifica itinerarios, giros, medidas, fachada y consistencia de las láminas según lo afectado. Si el usuario solo pide incorporar criterios a la habilidad, registra el procedimiento y continúa usando el modelo y las láminas vigentes como referencia del proyecto.
+
+
 ## Resuelve las dos plantas y la escalera juntas
 
 1. Lee el programa, el acceso, el frente, los niveles y la geometría confirmada. Dibuja PB y PA con la misma orientación y referencias. Marca la entrada, las zonas sociales y privadas, el acceso a los baños, la salida de la escalera y la relación de los espacios principales con el exterior.
@@ -13,6 +22,16 @@ Usa esta guía para diseñar una vivienda de dos plantas o corregir su distribuc
 - Levanta el alzado frontal desde las dos plantas y los niveles reales. Define una jerarquía que permita reconocer el acceso desde la calle, con un volumen dominante y elementos secundarios coherentes. Controla la proporción entre áreas macizas y aberturas. Agrupa o alinea dinteles, antepechos o jambas en ejes deliberados, según lo permitan el uso interior y la estructura. Repite ritmos cuando ayuden a leer el conjunto y justifica los desalineamientos.
 - Relaciona cada ventana con el ambiente detrás. Revisa entrada de luz, ventilación, privacidad, vistas desde la calle, mobiliario y protección frente al sol y la lluvia. Decide materiales, salientes y remates junto con las juntas de fachada, cubierta y drenaje. Usa el estilo o las referencias del usuario si están disponibles.
 - Revisa un alzado frontal ortográfico y una isométrica del acceso desde la calle. Usa una vista de trabajo con materiales legibles. Compara con PB y PA para verificar puerta de entrada, vanos, alturas, salientes y encuentros. Si el frente visible exige otra perspectiva, añade solo la que ayude a resolver el encargo.
+
+## Genera alternativas de composición
+
+Antes de modelar una fachada nueva o rehacer una que no funciona, define qué debería sentirse distinto desde la calle y qué uso sostiene la idea. Usa el acceso, la distribución, el entorno confirmado y una referencia del usuario si existe. Compara dos esquemas pequeños desde el mismo ángulo y con los mismos niveles. Cambia una decisión espacial entre ellos, por ejemplo un balcón que prolonga un dormitorio frente a una logia retranqueada que protege la privacidad. Para un cambio puntual, desarrolla una sola opción si la intención del usuario ya está definida.
+
+- Trabaja primero en masas, llenos y vacíos. Prueba quiebres de profundidad, volúmenes que se retranquean, aleros habitables, balcones conectados, patios o celosías que regulan vistas. Elige los que resuelvan el encargo. Define materiales después de que el volumen y la entrada se lean con claridad.
+- Justifica cada elemento protagonista por el uso que aporta y por su efecto en PB y PA. Para un balcón, comprueba dónde se entra, área aprovechable, relación con el ambiente, sombra y privacidad. Deja definidos en concepto su borde y protección. Verifica luego soporte, drenaje y requisitos nicaragüenses vigentes cuando se conozcan el municipio y los datos técnicos. Declara los supuestos que afecten la propuesta.
+- Elige la variante según lectura desde la calle, utilidad, relación con el interior y efecto en la envolvente. Modela la elegida con geometría real y vuelve a verla desde el alzado y una perspectiva a altura de acceso. Si el render sugiere un balcón, una puerta o un vacío que el IFC o RVT carece, resuélvelo antes de presentar la vista como evidencia. En ajustes mayores sobre un modelo aprobado, crea una variante de trabajo para comparar.
+- Para la vivienda 10 × 20 m, un balcón frontal ligado al dormitorio de PA puede dar espesor al frente y proteger el acceso debajo. Compara esa opción con una logia retranqueada si el predio limita el vuelo o el usuario prioriza privacidad; revisa el sacrificio de área interior y el área exterior útil en ambos casos.
+
 
 ## Revisión visual de la fachada
 
@@ -34,6 +53,12 @@ Usa esta guía para diseñar una vivienda de dos plantas o corregir su distribuc
 Entrega PB y PA con recorridos y giros de puertas, un corte por la escalera y un alzado frontal con una vista 3D cuando el alcance sea una vivienda completa. En ajustes puntuales basta la evidencia directa. Para cada incidencia anota ubicación o ID, valor o condición inicial, cambio propuesto o ejecutado y comprobación final. Si solo dispones de revit-local, toma sus datos de identificación y revisa cotas, geometría y composición con vistas o planos aportados, o con otro acceso autorizado que pueda medir y mostrar el modelo. Marca los controles que sigan pendientes.
 
 ## Referencias de diseño consultadas
+
+- [CAD Space Planning](https://github.com/QQ-L-XX/cad-space-planning-skill/blob/main/SKILL.md) aporta el inventario de geometría que se conserva, la comprobación de accesos y el contraste del mobiliario con la planta existente.
+- [Room Planner](https://github.com/os890/poc-room-planner-skill) aporta el estudio de muebles a escala y su relación con dimensiones y aberturas.
+
+
+- [Architectural Concept Design](https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design/blob/main/skills/architectural-concept-design/SKILL.md) documenta un flujo de concepto que relaciona programa, planta, fachada y modelo con controles de geometría y circulación.
 
 - [Gridline](https://github.com/MakeItEzzz555/Gridline) ofrece guías de programación, diseño esquemático y revisión de alternativas.
 - [FloorScript](https://github.com/YeomansIII/floorscript/blob/main/.claude/skills/generate-floorplan/SKILL.md) documenta giros, circulación y la ubicación de vanos mediante una referencia y una distancia.

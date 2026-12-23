@@ -12,7 +12,7 @@ Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al inicia
 | Encargo | Sección que guía el trabajo |
 | --- | --- |
 | Leer o editar el proyecto abierto | [revit-local y Revit 2027](references/revit-mcp.md). |
-| Diseñar distribución, fachada, escalera, puertas o ventanas | [Diseño residencial](references/diseno-residencial.md). Para un ajuste puntual, lee la sección del elemento. |
+| Diseñar distribución, fachada, escalera, puertas o ventanas | [Diseño residencial](references/diseno-residencial.md). Para una fachada nueva o una revisión de diseño, compara alternativas de composición antes del modelado. Para un ajuste puntual, lee la sección del elemento. |
 | Levantar una casa en BIM 3D | [Modelado de vivienda](references/arquitectura.md#modelado-3d-de-vivienda), más [diseño residencial](references/diseno-residencial.md) cuando haya decisiones de diseño. |
 | Elegir vistas, conservar el RVT o RTE del equipo, preparar láminas o cajetín | [Vistas del Navegador](references/estilo-laminas-equipo.md#trabaja-en-las-vistas-del-navegador). Para láminas, consulta el estilo y las opciones de entrega editable o vectorial del mismo archivo. |
 | Revisar planos, cuadros o cantidades | [Revisión y documentación](references/arquitectura.md#revisión-y-documentación). |
@@ -20,6 +20,8 @@ Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al inicia
 | Proyecto real en Nicaragua con decisiones sujetas a norma, factibilidad o trámite | [Normativa de Nicaragua](references/normativa-nicaragua.md#integra-la-normativa-al-diseño). Consulta los temas afectados aunque el encargo no mencione cumplimiento. |
 
 ## Reutiliza el contexto
+
+- Para continuar un proyecto, parte de la revisión vigente y de los acuerdos anteriores. Comprueba [la distribución existente](references/diseno-residencial.md#revisa-la-distribución-a-partir-del-proyecto-actual) y limita los ajustes al problema y alcance solicitados.
 
 - Identifica entregable, modelo o revisión, vistas y evidencia suficiente para comprobarlo. Lee los apartados y láminas pertinentes. Amplía la consulta cuando un dato falte, haya una contradicción o se necesite otra vista para verificar. Puedes sacar un resumen interno breve para un encargo largo con modelo, revisión, vistas, cotas, fuente, decisiones y pendientes. Reutilízalo al continuar y vuelve a leer lo que pueda haber cambiado.
 - Para un modelo abierto, usa `project_info` al inicio del trabajo o si cambia el documento. Si el objetivo es la puerta seleccionada, consulta la selección actual y abre solo su vista o evidencia pertinente. Para trabajos amplios, limita la lectura a los niveles, categorías, láminas y vistas del alcance. Reutiliza los resultados vigentes y agrupa lecturas si la herramienta lo permite. Con `revit-local`, consulta en secuencia. Si un listado llega al límite, comprueba el alcance antes de usarlo como inventario.
