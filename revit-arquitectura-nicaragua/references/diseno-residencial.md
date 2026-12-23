@@ -48,6 +48,20 @@ Antes de modelar una fachada nueva o rehacer una que no funciona, define qué de
 - Caso de control del encargo. Con referencias confirmadas, 7 cm equivalen a 70 mm y faltan 30 mm para llegar a 100 mm. Determina el sentido del desplazamiento en la planta y mueve únicamente la instancia indicada si el anfitrión, el ancho útil, el giro y las interferencias lo permiten. Obtén una cota nueva desde los mismos puntos y reporta antes y después. Si la familia dibuja el marco con detalle simplificado, verifica en una vista o detalle que represente la cara usada por la cota.
 - Para ventanas, comprueba nivel y altura de antepecho desde piso terminado, ancho, altura de dintel, sentido de apertura y relación con fachada, interior, barandas y estructura. Cambia solo las ventanas afectadas. Si la corrección requiere otro tipo, usa uno existente compatible o duplica el tipo cuando haya acceso de edición para que el cambio quede acotado.
 
+## Comprobación previa a la entrega
+
+Haz esta pasada en las vistas de trabajo de la plantilla. Para una intervención pequeña, aplica las filas relacionadas. Para una vivienda completa, comprueba todos los puntos que sean pertinentes y guarda evidencia de las vistas, cotas o IDs afectados. Resuelve los conflictos comprobados antes de cerrar, dentro del alcance y acceso disponibles. Si un criterio depende del municipio, una cota ausente o una revisión profesional, registra ese punto con su ubicación. Una revisión declarada necesita una vista, medida o consulta que la sustente.
+
+| Comprueba | Evidencia y corrección |
+| --- | --- |
+| Recorridos y privacidad | Traza desde el acceso hasta las zonas sociales y desde la escalera hasta dormitorios, baño y balcón si existe. Confirma que el recorrido hacia un espacio común funcione sin atravesar un recinto privado. Si el giro de una puerta o un mueble entorpece el paso, comprueba el claro entre caras terminadas, corrige y repite el recorrido. |
+| Amoblado y puertas | Dibuja muebles a escala con su espacio de uso, incluidos sillas retiradas, cajones y armarios abiertos. Comprueba las hojas en planta contra paredes, muebles y peldaños. Si el detalle de puerta del equipo aplica, confirma las caras y acota la separación lateral de 100 mm. |
+| Escalera y núcleo de servicios | Comprueba en PB, PA y corte el arranque, el desembarco, las puertas adyacentes y el hueco. Relaciona el baño y la lavandería con las áreas húmedas del otro nivel cuando sea viable. Verifica las medidas de seguridad con el criterio local aplicable cuando corresponda. |
+| Fachada y ventanas | Relaciona cada vano con su ambiente. Revisa el alzado y la vista 3D desde la calle para comprobar jerarquía del acceso, proporción, profundidad, ritmo, sombra y privacidad. Comprueba en planta que los espacios exteriores que muestre la fachada tengan acceso y uso. Si una parte del frente queda débil, ajusta volumen, hueco o protección y vuelve a mirar. |
+| Concordancia de entrega | Compara modelo, plantas amobladas y acotadas, corte, alzado y captura, según el alcance. Comprueba niveles, accesos, cotas y elementos cambiados. Entrega las vistas que permitan localizar la mejora y enumera brevemente los puntos que sigan pendientes. |
+
+Para ahorrar tiempo, reúne en un solo diagnóstico los problemas observables de la revisión en curso. Prioriza los que afecten uso o circulación y agrupa ajustes compatibles. Revisa otra vez las zonas modificadas y sus dependencias. Si hay varias variantes, marca cuál se usó para el IFC y sus láminas.
+
 ## Evidencia antes de dar el diseño por revisado
 
 Entrega PB y PA con recorridos y giros de puertas, un corte por la escalera y un alzado frontal con una vista 3D cuando el alcance sea una vivienda completa. En ajustes puntuales basta la evidencia directa. Para cada incidencia anota ubicación o ID, valor o condición inicial, cambio propuesto o ejecutado y comprobación final. Si solo dispones de revit-local, toma sus datos de identificación y revisa cotas, geometría y composición con vistas o planos aportados, o con otro acceso autorizado que pueda medir y mostrar el modelo. Marca los controles que sigan pendientes.

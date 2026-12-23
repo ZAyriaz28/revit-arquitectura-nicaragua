@@ -2,22 +2,23 @@
 
 Skill en español para trabajar con **Revit 2027 en Windows** desde **Codex** o **Claude**. Usa la planta, la plantilla y las familias del proyecto para modelar viviendas en 3D, comprobar encuentros entre zapatas y columnas, preparar documentación y consultar normativa nicaragüense.
 
-**Versión 1.8** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.8/revit-arquitectura-nicaragua-v1.8.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
+**Versión 1.9** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.9/revit-arquitectura-nicaragua-v1.9.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
 ## Ejemplo de vivienda de dos plantas
 
-Anteproyecto para un lote de 10 × 20 m. Las dos vistas corresponden al mismo modelo IFC en modo sombreado de Open IFC Viewer.
+Anteproyecto revisado para un lote de 10 × 20 m. En planta baja, el recorrido enlaza el acceso con la cocina y el patio. En planta alta, la escalera llega al estar familiar, que comunica con el balcón sin pasar por un dormitorio.
 
-![Vista de tres cuartos del acceso y la fachada de la vivienda](docs/images/vivienda-modelo-y-fachada.png)
+![Plantas amobladas de la vivienda con los recorridos principales en azul](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-vista-de-plantas.png)
 
-![Vista posterior de la vivienda con salida al patio](docs/images/vivienda-10x20-patio.png)
+![Corte horizontal del IFC que muestra la escalera, los dormitorios y el estar](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-corte-interior.png)
 
-### Planos de la vivienda en SVG
+### Modelo y planos de la revisión
 
-Láminas A1 horizontales a escala 1:50, preparadas a partir del modelo IFC. Abre los archivos SVG para ver las cotas y los textos a mayor tamaño.
+- [Modelo IFC revisado](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion.ifc)
+- [Lámina 01 · Plantas baja y alta, amobladas y acotadas (SVG)](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-lamina-01.svg)
+- [Lámina 02 · Fachada frontal y corte por la escalera (SVG)](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-lamina-02.svg)
 
-- [Lámina 01 · Plantas baja y alta, amobladas y acotadas](docs/planos/casa-10x20-lamina-01.svg)
-- [Lámina 02 · Fachada frontal y corte por la escalera](docs/planos/casa-10x20-lamina-02.svg)
+Láminas A1 a escala 1:50. La captura 3D se exportó desde Open IFC Viewer con un corte horizontal. La [primera versión de las láminas](docs/planos/) queda como antecedente.
 
 ## Empieza aquí
 
@@ -55,7 +56,7 @@ Para trabajar con el modelo, el asistente reutiliza los datos vigentes y agrupa 
 
 ### Opción rápida con PowerShell en Windows
 
-Descarga el ZIP de la [versión 1.8](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.8) con una cuenta que tenga acceso al repositorio o usa una copia del ZIP que te compartieron. Abre **Windows PowerShell** con el usuario de Codex. Pega el bloque completo y, cuando lo pida, indica la ruta del ZIP de la v1.8.
+Descarga el ZIP de la [versión 1.9](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.9) con una cuenta que tenga acceso al repositorio o usa una copia del ZIP que te compartieron. Abre **Windows PowerShell** con el usuario de Codex. Pega el bloque completo y, cuando lo pida, indica la ruta del ZIP de la v1.9.
 
 ```powershell
 $skills = Join-Path $env:USERPROFILE '.agents\skills'
@@ -63,13 +64,13 @@ $destino = Join-Path $skills 'revit-arquitectura-nicaragua'
 $archivo = Join-Path $destino 'SKILL.md'
 $yaInstalada = Test-Path -LiteralPath $archivo -PathType Leaf
 
-$zip = (Read-Host 'Pega la ruta completa del ZIP de la v1.8').Trim('"')
+$zip = (Read-Host 'Pega la ruta completa del ZIP de la v1.9').Trim('"')
 Expand-Archive -LiteralPath $zip -DestinationPath $skills -Force -ErrorAction Stop
 
 if ($yaInstalada) {
-    Write-Host "Skill actualizada a v1.8 en $destino"
+    Write-Host "Skill actualizada a v1.9 en $destino"
 } else {
-    Write-Host "Skill v1.8 instalada en $destino"
+    Write-Host "Skill v1.9 instalada en $destino"
 }
 ```
 
@@ -92,19 +93,23 @@ Cuando termine, abre un chat nuevo de **Codex** y escribe `$revit-arquitectura-n
 
 ## Instalación en Claude Desktop y Cowork
 
-1. Descarga `revit-arquitectura-nicaragua-v1.8.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.8). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
+1. Descarga `revit-arquitectura-nicaragua-v1.9.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.9). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
 2. En Claude, abre **Plugins → Add → Upload plugin** y selecciona el ZIP. Si tu interfaz muestra el menú anterior, usa **Customize → Skills → + → Create skill → Upload a skill**.
 3. Si no aparece la opción, revisa **Settings → Capabilities → Create and edit files**. En versiones anteriores se llama **Code execution and file creation**. Si usas una cuenta administrada y la opción sigue oculta, consulta los ajustes de skills de tu organización.
 4. Comprueba que esté habilitada. En una conversación nueva puedes pedir **«Usa la skill `revit-arquitectura-nicaragua`»**.
 5. Para usar el modelo abierto, conecta el MCP en **Claude Desktop para Windows**. En la conversación local, comprueba si aparece en **+ → Connectors**. Si la pestaña Chat no ofrece las herramientas locales, prueba en **Cowork** desde la app o en **Claude Code local**. Abre Revit y Claude en el mismo Windows.
 
+Para diseño residencial en Claude Desktop o Cowork, elige un nivel de esfuerzo **High** o superior en el menú del modelo cuando esté disponible. La edición para subir al chat usa el ZIP estándar. [Ajustes de esfuerzo y razonamiento en Claude](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings)
+
 [Carga de skills en Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Conectores locales de Claude](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) · [Disponibilidad de conectores por superficie](https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors)
 
 ## Instalación en Claude Code
 
-Si ya subiste y activaste la skill en tu cuenta de Claude, verifica si tu sesión de Claude Code la sincroniza. Para instalarla manualmente, descomprime el ZIP y copia la carpeta `revit-arquitectura-nicaragua` a `%USERPROFILE%\.claude\skills\` para usarla en todos tus proyectos, o a `.claude\skills\` dentro del proyecto para limitarla a ese proyecto. Abre una sesión local y usa `/revit-arquitectura-nicaragua` si la instalaste en disco, o selecciona la skill sincronizada que aparezca en el menú. Comprueba el conector con `/mcp`.
+1. Descarga [la edición para Claude Code](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.9/revit-arquitectura-nicaragua-v1.9-claude-code.zip).
+2. Extrae la carpeta `revit-arquitectura-nicaragua` en `%USERPROFILE%\.claude\skills\` o en `.claude\skills\` dentro del proyecto. Actualiza la copia en su ubicación existente si ya la tenías.
+3. En una sesión local ejecuta `/revit-arquitectura-nicaragua`. Esta edición solicita `effort: high` para el turno que usa la habilidad en modelos compatibles. Comprueba la conexión a Revit con `/mcp`.
 
-[Skills y sincronización en Claude Code](https://code.claude.com/docs/en/skills) · [MCP en Claude Code](https://code.claude.com/docs/en/mcp)
+[Configuración de esfuerzo por habilidad](https://code.claude.com/docs/en/skills#frontmatter-reference) · [MCP en Claude Code](https://code.claude.com/docs/en/mcp)
 
 ## Conecta el MCP a Revit 2027
 
@@ -186,6 +191,7 @@ Contrasta el título y la vista con lo que muestra Revit. Si el servidor está r
 ```text
 README.md
 docs/images/                Ilustraciones del README
+docs/ejemplos/              IFC, láminas y capturas del anteproyecto revisado
 revit-arquitectura-nicaragua/
 ├── SKILL.md
 └── references/

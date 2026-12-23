@@ -29,6 +29,9 @@ Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al inicia
 
 ## Trabaja y verifica
 
+- Para diseño o revisión residencial, usa [la comprobación previa a la entrega](references/diseno-residencial.md#comprobación-previa-a-la-entrega). Resuelve los fallos básicos detectables con la información disponible y verifica de nuevo el área afectada. Cuando el problema recorra varias vistas, coordina el cambio antes de entregar.
+- En Claude, dedica más razonamiento al diseño y a la revisión sin alargar la respuesta. Para un encargo de vivienda, compara las alternativas que cambien el resultado, inspecciona las vistas y reserva una segunda pasada para comprobar el modelo o las láminas. En un ajuste puntual, verifica el elemento y sus relaciones directas. Reutiliza la evidencia y evita volver a leer archivos que siguen vigentes.
+
 - En Nicaragua, antes de fijar o cambiar medidas sujetas a norma, comprueba el criterio vigente para el municipio, uso y etapa. Aplica sus requisitos al diseño y cita la disposición que afecte la propuesta. Mantén pendientes los puntos que dependan de datos o fuentes por confirmar.
 
 - Trabaja desde las vistas existentes del Navegador del equipo. Conserva nombres, organización y configuración. Crea o duplica una vista de trabajo solo si falta una útil o necesitas aislar cambios de presentación. `revit-local` permite consultas. Para modelar, medir, activar vistas o modificar elementos, usa un acceso compatible y autorizado.
