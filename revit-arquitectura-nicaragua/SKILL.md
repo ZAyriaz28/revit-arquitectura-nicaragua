@@ -13,6 +13,7 @@ Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al inicia
 | --- | --- |
 | Leer o editar el proyecto abierto | [revit-local y Revit 2027](references/revit-mcp.md). |
 | Diseñar distribución, fachada, escalera, puertas o ventanas | [Diseño residencial](references/diseno-residencial.md). Para una fachada nueva o una revisión de diseño, compara alternativas de composición antes del modelado. Para un ajuste puntual, lee la sección del elemento. |
+| Empezar una casa desde cero en Revit | [Insumos, arranque BIM y coordinación de estructura](references/estructura-y-cimentacion.md#inicia-una-vivienda-desde-cero). Sigue además el flujo de diseño y modelado según la etapa. |
 | Levantar una casa en BIM 3D | [Modelado de vivienda](references/arquitectura.md#modelado-3d-de-vivienda), más [diseño residencial](references/diseno-residencial.md) cuando haya decisiones de diseño. |
 | Elegir vistas, conservar el RVT o RTE del equipo, preparar láminas o cajetín | [Vistas del Navegador](references/estilo-laminas-equipo.md#trabaja-en-las-vistas-del-navegador). Para láminas, consulta el estilo y las opciones de entrega editable o vectorial del mismo archivo. |
 | Revisar planos, cuadros o cantidades | [Revisión y documentación](references/arquitectura.md#revisión-y-documentación). |

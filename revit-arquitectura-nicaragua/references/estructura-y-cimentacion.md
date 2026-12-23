@@ -1,5 +1,30 @@
 # Coordinación de estructura y cimentación
 
+## Inicia una vivienda desde cero
+
+Primero define el nivel de trabajo. El anteproyecto permite coordinar espacios, niveles y zonas reservadas para la estructura. Para representar cimentación, secciones resistentes o armado definitivos, usa el diseño y los detalles revisados por el profesional responsable.
+
+### Insumos de partida
+
+| Insumo | Qué debe resolverse |
+| --- | --- |
+| Predio | Municipio, levantamiento, linderos, frente, niveles del terreno y referencia vertical. Para una obra real, verifica restricciones aplicables y solicita al responsable el estudio de suelo que requiera el caso. |
+| Programa de vivienda | Plantas previstas, cantidad de niveles, usos, ubicación de la escalera, huecos principales, cubierta y posibilidad de ampliación. Identifica cargas especiales previstas, como un tanque, para que el responsable las incorpore. |
+| Base BIM | Versión de Revit y plantilla `.rte` del equipo. Si hay un `.rvt` de referencia, usa una copia de trabajo cuando corresponda. Comprueba familias y tipos, unidades, vistas estructurales, cajetín y convención de marcas. |
+| Datos para modelar estructura | Planta de ejes y apoyos, sistema y materiales, niveles y cotas, cuadros de cimentación, columnas, vigas y losas y detalles de refuerzo o conexiones según el alcance. Registra fuente y revisión. |
+
+### Orden de trabajo en Revit
+
+1. **Prepara el archivo.** Crea un proyecto desde la plantilla del equipo y verifica unidades, referencia de niveles, ejes, origen y orientación con lo disponible. Prepara plantas de arquitectura y estructura por nivel, planta de cimentación, un corte de coordinación y una vista 3D de trabajo. Si la plantilla es arquitectónica, verifica disciplina y rango de vista antes de concluir que faltan elementos debajo del nivel.
+2. **Coordina arquitectura y sistema resistente.** Define distribución, luces entre ejes, escaleras, pasos de instalaciones y grandes aberturas junto con el responsable. Identifica qué elementos conducen cargas de cubierta y entrepiso hasta el terreno, incluidos los previstos para acciones laterales. Distingue muros resistentes de divisiones y columnas arquitectónicas. Si el sistema todavía es conceptual, marca las hipótesis y revisa su impacto sobre espacios, apoyos y vanos.
+3. **Modela lo definido.** Usa categorías nativas: cimentaciones según el sistema aprobado, pedestales donde el detalle los indique, pilares y muros resistentes, vigas, losas y estructura de cubierta. Coteja nivel, desfase, marca, orientación, sección y material. Aplica los detalles de armado por anfitrión y tramo. Si disciplinas trabajan en archivos separados, verifica coordenadas, niveles y responsabilidad sobre los elementos antes de vincular o copiar.
+4. **Haz una pasada de coordinación.** Sigue cubierta o entrepiso → vigas o muros → columnas o muros → apoyo → cimentación. Comprueba en planta y cortes las caras reales de apoyo, los cambios de nivel, la continuidad de apoyos entre plantas, los bordes de losa, los huecos y los cruces con instalaciones. Expón por eje o marca cualquier apoyo sin resolver, pieza duplicada o abertura incompatible. Si se requiere modelo analítico, verifica su conectividad y asociación al físico como tarea propia.
+5. **Emite lo que corresponde a la etapa.** Prepara plantas de cimentación, entrepiso y techo según alcance, cortes por encuentros, detalles y cuadros por marca. Si se piden cantidades, coteja unidades y fase, elementos duplicados, criterio bruto o neto y una muestra contra el modelo. Registra qué queda pendiente del calculista, del levantamiento o del municipio. Usa la [ruta de normativa nicaragüense](normativa-nicaragua.md#integra-la-normativa-al-diseño) para verificar la disposición aplicable al sitio.
+
+Si lo único disponible es el programa y la medida del terreno, avanza con una distribución conceptual, niveles propuestos y ejes de coordinación identificados. Reserva espacio para la estructura y registra los datos que faltan antes de modelar apoyos y armado definitivos. Para una vivienda de dos niveles, comprueba pronto la coincidencia de apoyos entre plantas y el efecto del hueco de escalera y de un balcón sobre los encuentros. `revit-local` permite consultas. Crear y editar el RVT requiere acceso de edición compatible.
+
+Referencias de Revit 2027: [crear un modelo](https://help.autodesk.com/cloudhelp/2027/ESP/Revit-GetStarted/files/GUID-3FF8DDB0-A015-4F94-B9DA-1FA96181FCA3.htm) · [plantillas estructurales y rango de vista](https://help.autodesk.com/view/RVT/2027/ENU/?guid=GUID-AFD0CA97-A2AE-46ED-A287-63B34EB0038E) · [selección para el modelo analítico](https://help.autodesk.com/cloudhelp/2027/ENU/Revit-StructEng/files/GUID-C749CD57-072E-40CF-AA7E-04B72A16F474.htm) · [vistas, láminas y cuadros](https://help.autodesk.com/cloudhelp/2027/ENU/Revit-DocumentPresent/files/GUID-75DFA31F-1733-48C9-9856-1F323C0AE0E4.htm).
+
 ## Lee la planta, el modelo y los detalles
 
 - Identifica el RVT, la vista de trabajo, niveles, ejes, fases, vínculos y convenciones de la plantilla. Busca la planta de cimentación, los cuadros de columnas y zapatas y los cortes vigentes. Extrae marcas, familias, tipos, dimensiones, cotas y excentricidades directamente de esas fuentes. Reutiliza las familias estructurales aprobadas del proyecto.
@@ -19,7 +44,7 @@
 - Abre un corte representativo por tipo de encuentro y revisa aparte las excepciones. Una vista 3D con caja de sección puede ayudar a mostrar el conjunto. Si el MCP solo devuelve niveles o cajas envolventes y no permite corroborar el contacto real, registra **pendiente de comprobación geométrica** para esos apoyos.
 - Para una revisión de varios elementos, reporta **eje o marca | ID de columna y apoyo | cota o evidencia del encuentro | estado y acción**. Distingue arreglos verificados, piezas aún separadas y uniones que dependen de un detalle o de una herramienta. La revisión BIM comprueba la coordinación geométrica. La aprobación para obra requiere el criterio del profesional responsable.
 
-Referencias de Autodesk Revit 2025: [pilares estructurales](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-StructEng/files/GUID-88B621A6-0A95-4BCD-9F21-3ADE585FE78E.htm) · [Zapatas aisladas](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-StructEng/files/GUID-032FE80B-E4C6-4CDD-9B27-162F29BCE344.htm) · [Adjuntar la base de una columna](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-ArchDes/files/GUID-5ED08D88-8A6B-4609-8E4C-E2C0E7AFB5E0.htm)
+Referencias de Autodesk Revit 2027: [pilares estructurales](https://help.autodesk.com/view/RVT/2027/ENU/?guid=GUID-88B621A6-0A95-4BCD-9F21-3ADE585FE78E) · [Zapatas aisladas](https://help.autodesk.com/view/RVT/2027/ENU/?guid=GUID-032FE80B-E4C6-4CDD-9B27-162F29BCE344) · [Adjuntar la base de una columna](https://help.autodesk.com/view/RVT/2027/ENU/?guid=GUID-5ED08D88-8A6B-4609-8E4C-E2C0E7AFB5E0)
 
 ## Estribos y armado en Revit
 
@@ -28,4 +53,4 @@ Referencias de Autodesk Revit 2025: [pilares estructurales](https://help.autodes
 3. **Relee el armado creado.** Contrasta por conjunto el anfitrión, forma, tipo, ganchos, cantidad, separación efectiva, primer y último estribo y recubrimiento. Revisa la sección transversal y un corte longitudinal o vista 3D apropiados si el MCP permite verlos. Registra si el conjunto queda fuera del anfitrión, si las zonas se traslapan o si no pudiste comprobar la geometría. Comprueba la vista de armado antes de concluir que una barra no existe.
 4. **Resuelve solo lo que tenga respaldo.** Si el plano, cuadro y modelo discrepan o falta un dato indispensable, indica el elemento, el tramo y el dato faltante en una sola consulta. Completa los demás tramos definidos. Si el servidor no puede crear armadura nativa, deja un cuadro de colocación con fuentes y pendientes para el trabajo manual. No deduzcas diámetro, recubrimiento, separación, ganchos o zonas de confinamiento a partir de una planta arquitectónica, de la apariencia de otro elemento o de valores genéricos.
 
-Referencias de Autodesk Revit 2025: [colocar armadura en un anfitrión](https://help.autodesk.com/cloudhelp/2025/ENU/Revit-StructEng/files/GUID-D61AF551-AD15-4FEC-966F-C048E0885212.htm) · [Distribuir conjuntos](https://help.autodesk.com/cloudhelp/2025/ENU/Revit-StructEng/files/GUID-7275163F-54C6-4684-99A5-7A61D7B1D061.htm) · [Restricciones y recubrimiento](https://help.autodesk.com/cloudhelp/2025/ENU/Revit-StructEng/files/GUID-C9757E0B-5ADB-4BEB-B6D4-28AC730FBE5E.htm)
+Referencias de Autodesk Revit 2027: [colocar armadura en un anfitrión](https://help.autodesk.com/cloudhelp/2027/ENU/Revit-StructEng/files/GUID-D61AF551-AD15-4FEC-966F-C048E0885212.htm) · [Distribuir conjuntos](https://help.autodesk.com/cloudhelp/2027/ENU/Revit-StructEng/files/GUID-52EF6C01-8B3E-45B5-A80B-F4EF7A404D7C.htm) · [Restricciones y recubrimiento](https://help.autodesk.com/cloudhelp/2027/ENU/Revit-StructEng/files/GUID-C9757E0B-5ADB-4BEB-B6D4-28AC730FBE5E.htm)
