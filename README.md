@@ -50,11 +50,21 @@ Abre **Windows PowerShell** en la computadora donde usarás Codex. Pega este blo
 
 ```powershell
 $skills = Join-Path $env:USERPROFILE '.agents\skills'
+$destino = Join-Path $skills 'revit-arquitectura-nicaragua'
+$archivo = Join-Path $destino 'SKILL.md'
+$yaInstalada = Test-Path -LiteralPath $archivo -PathType Leaf
+
 $zip = Join-Path $env:TEMP 'revit-arquitectura-nicaragua-v1.5.zip'
 $url = 'https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.5/revit-arquitectura-nicaragua-v1.5.zip'
+
 Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing -ErrorAction Stop
 Expand-Archive -LiteralPath $zip -DestinationPath $skills -Force -ErrorAction Stop
-Get-Item -LiteralPath (Join-Path $skills 'revit-arquitectura-nicaragua\SKILL.md')
+
+if ($yaInstalada) {
+    Write-Host "Skill actualizada a v1.5 en $destino"
+} else {
+    Write-Host "Skill v1.5 instalada en $destino"
+}
 ```
 
 Cuando termine, abre un chat nuevo de **Codex** y escribe `$revit-arquitectura-nicaragua` en el cuadro de mensaje. Si no aparece, reinicia Codex. Para acceder al modelo abierto, configura también el [MCP de Revit](#conecta-el-mcp-a-revit-2027).
