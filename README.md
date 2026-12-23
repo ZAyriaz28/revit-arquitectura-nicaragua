@@ -2,7 +2,7 @@
 
 Skill en español para trabajar con **Revit 2025 en Windows** desde **Codex** o **Claude**. Usa la planta, la plantilla y las familias del proyecto para modelar viviendas en 3D, comprobar encuentros entre zapatas y columnas, preparar documentación y consultar normativa nicaragüense.
 
-**Versión 1.3** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.3/revit-arquitectura-nicaragua-v1.3.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
+**Versión 1.4** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.4/revit-arquitectura-nicaragua-v1.4.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
 ## Cómo se vería una vivienda
 
@@ -35,6 +35,7 @@ flowchart LR
 | --- | --- |
 | Levantar una planta en 3D | Usa las líneas del croquis como guía. Reutiliza ejes, niveles, familias y tipos del proyecto. Crea muros, pisos, cubierta y vanos según el alcance y comprueba el volumen en una vista 3D cuando el conector lo permite. |
 | Coordinar zapatas y columnas | Parte del plano estructural y de la plantilla existente. Comprueba qué apoyo corresponde a cada columna, sus cotas y el encuentro en corte o por geometría. Si hay pedestal, revisa los dos encuentros. |
+| Modelar estribos por tramo | Busca el detalle aprobado y los tipos de armadura de la plantilla. Si el MCP admite armadura nativa, coloca los conjuntos en su anfitrión y verifica recubrimiento, separación, cantidades y extremos de cada zona. |
 | Revisar arquitectura | Busca datos en el modelo y en los planos antes de preguntar. Revisa circulaciones, medidas útiles, iluminación, ventilación y coordinación según la tarea. |
 | Preparar láminas y cantidades | Usa las vistas, convenciones y fases del modelo. Comprueba escalas, cuadros de áreas, categorías, unidades y alcance de los recuentos. |
 | Consultar requisitos en Nicaragua | Localiza la norma por municipio, uso y etapa. Cita la fuente, verifica su vigencia para el caso y señala qué datos siguen pendientes. |
@@ -66,7 +67,7 @@ Copy-Item -LiteralPath '.\revit-arquitectura-nicaragua' -Destination $codexSkill
 
 ## Instalación en Claude Desktop y Cowork
 
-1. Descarga `revit-arquitectura-nicaragua-v1.3.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.3). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
+1. Descarga `revit-arquitectura-nicaragua-v1.4.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.4). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
 2. En Claude, abre **Plugins → Add → Upload plugin** y selecciona el ZIP. Si tu interfaz muestra el menú anterior, usa **Customize → Skills → + → Create skill → Upload a skill**.
 3. Si no aparece la opción, revisa **Settings → Capabilities → Create and edit files**. En versiones anteriores se llama **Code execution and file creation**. Si usas una cuenta administrada y la opción sigue oculta, consulta los ajustes de skills de tu organización.
 4. Comprueba que esté habilitada. En una conversación nueva puedes pedir **«Usa la skill `revit-arquitectura-nicaragua`»**.
@@ -149,6 +150,16 @@ Comprueba el valor en **Propiedades → Comentarios** de la puerta. Para deshace
 > Usa el plano estructural aprobado y la plantilla actual. Revisa cada apoyo por eje y nivel. Muéstrame en corte dónde queda una columna suspendida, desplazada o sin apoyo definido. Corrige solo los encuentros con cotas y detalles suficientes. Dame los IDs de los elementos verificados y los pendientes.
 
 **Cómo comprobarlo.** En planta, coteja el eje y la posición del apoyo. En corte, comprueba que la base de la columna llegue a la cara de apoyo indicada. Si hay pedestal, revisa columna–pedestal y pedestal–zapata. Una limpieza gráfica de la unión puede cambiar cómo se ve el encuentro. La revisión geométrica y la aprobación estructural son comprobaciones distintas. [Flujo de cimentación](revit-arquitectura-nicaragua/references/estructura-y-cimentacion.md)
+
+### Estribos en una columna o viga
+
+![Ilustración de una columna de concreto abierta para mostrar estribos resaltados alrededor de las barras verticales](docs/images/estribos-columna.png)
+
+*Ilustración generada para identificar visualmente los estribos. La geometría del cierre, el recubrimiento y la distribución se leen en el detalle de armado del proyecto.*
+
+> Haz los estribos de las columnas seleccionadas según el detalle de armado aprobado. Usa las formas y tipos que correspondan en nuestra plantilla. Revisa qué armadura existe, modela lo que falta y verifica anfitrión, recubrimiento, separación y cantidad por tramo. Si un dato indispensable no está en el modelo ni en los planos, dime cuál y a qué tramo afecta.
+
+**Cómo comprobarlo.** Revisa un corte transversal para ver la posición y el recubrimiento. Usa un corte longitudinal para comprobar el comienzo, el final y la distribución de cada conjunto. Si el MCP carece de una herramienta de armadura, la skill puede entregar el cuadro de colocación para completarlo en Revit. [Flujo de estribos](revit-arquitectura-nicaragua/references/estructura-y-cimentacion.md#estribos-y-armado-en-revit)
 
 ### Norma y expediente para una alcaldía
 
