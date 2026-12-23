@@ -2,7 +2,7 @@
 
 Skill en español para trabajar con **Revit 2027 en Windows** desde **Codex** o **Claude**. Usa la planta, la plantilla y las familias del proyecto para modelar viviendas en 3D, comprobar encuentros entre zapatas y columnas, preparar documentación y consultar normativa nicaragüense.
 
-**Versión 1.5** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.5/revit-arquitectura-nicaragua-v1.5.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
+**Versión 1.6** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.6/revit-arquitectura-nicaragua-v1.6.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
 ## Cómo se vería una vivienda
 
@@ -46,7 +46,7 @@ Para trabajar con el modelo, el asistente reutiliza los datos vigentes y agrupa 
 
 ### Opción rápida con PowerShell en Windows
 
-Abre **Windows PowerShell** en la computadora donde usarás Codex. Pega este bloque completo y presiona **Enter**. El bloque instala o actualiza la versión 1.5 desde GitHub en el perfil de Windows que lo ejecuta. Puedes ejecutarlo desde cualquier directorio.
+Abre **Windows PowerShell** en la computadora donde usarás Codex. Pega este bloque completo y presiona **Enter**. El bloque instala o actualiza la versión 1.6 desde GitHub en el perfil de Windows que lo ejecuta. Puedes ejecutarlo desde cualquier directorio.
 
 ```powershell
 $skills = Join-Path $env:USERPROFILE '.agents\skills'
@@ -54,16 +54,16 @@ $destino = Join-Path $skills 'revit-arquitectura-nicaragua'
 $archivo = Join-Path $destino 'SKILL.md'
 $yaInstalada = Test-Path -LiteralPath $archivo -PathType Leaf
 
-$zip = Join-Path $env:TEMP 'revit-arquitectura-nicaragua-v1.5.zip'
-$url = 'https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.5/revit-arquitectura-nicaragua-v1.5.zip'
+$zip = Join-Path $env:TEMP 'revit-arquitectura-nicaragua-v1.6.zip'
+$url = 'https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.6/revit-arquitectura-nicaragua-v1.6.zip'
 
 Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing -ErrorAction Stop
 Expand-Archive -LiteralPath $zip -DestinationPath $skills -Force -ErrorAction Stop
 
 if ($yaInstalada) {
-    Write-Host "Skill actualizada a v1.5 en $destino"
+    Write-Host "Skill actualizada a v1.6 en $destino"
 } else {
-    Write-Host "Skill v1.5 instalada en $destino"
+    Write-Host "Skill v1.6 instalada en $destino"
 }
 ```
 
@@ -86,7 +86,7 @@ Cuando termine, abre un chat nuevo de **Codex** y escribe `$revit-arquitectura-n
 
 ## Instalación en Claude Desktop y Cowork
 
-1. Descarga `revit-arquitectura-nicaragua-v1.5.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.5). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
+1. Descarga `revit-arquitectura-nicaragua-v1.6.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.6). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
 2. En Claude, abre **Plugins → Add → Upload plugin** y selecciona el ZIP. Si tu interfaz muestra el menú anterior, usa **Customize → Skills → + → Create skill → Upload a skill**.
 3. Si no aparece la opción, revisa **Settings → Capabilities → Create and edit files**. En versiones anteriores se llama **Code execution and file creation**. Si usas una cuenta administrada y la opción sigue oculta, consulta los ajustes de skills de tu organización.
 4. Comprueba que esté habilitada. En una conversación nueva puedes pedir **«Usa la skill `revit-arquitectura-nicaragua`»**.
@@ -114,6 +114,11 @@ Contrasta el título y la vista con lo que muestra Revit. Si el servidor está r
 
 ## Ejemplos de trabajo en Revit
 
+### Vivienda de dos plantas
+
+> Diseña la vivienda desde nuestras vistas de PB y PA. Revisa la escalera en corte y la fachada en el alzado frontal y en la vista 3D. Comprueba los giros de puertas, la separación de marcos según nuestro detalle y la relación de las ventanas con cada ambiente. Aplica las disposiciones nicaragüenses vigentes que afecten al diseño.
+
+[Guía de diseño residencial](revit-arquitectura-nicaragua/references/diseno-residencial.md) · [Normativa de Nicaragua](revit-arquitectura-nicaragua/references/normativa-nicaragua.md)
 ### Juego de planos con la plantilla del equipo
 
 > Prepara las láminas con nuestro estilo A1 horizontal. Usa la plantilla del equipo y conserva las vistas y los grupos del Navegador. Crea o duplica vistas de trabajo para los ajustes de presentación.
@@ -173,6 +178,7 @@ revit-arquitectura-nicaragua/
 ├── SKILL.md
 └── references/
     ├── arquitectura.md
+    ├── diseno-residencial.md
     ├── estilo-laminas-equipo.md
     ├── estructura-y-cimentacion.md
     ├── normativa-nicaragua.md

@@ -6,9 +6,25 @@ Aplica esta referencia cuando pidan un juego de planos, una lámina, el cajetín
 
 - Usa el RVT o RTE del equipo como fuente de la organización del proyecto. La captura del Navegador y los PDF sirven de referencia. Para conservar o reutilizar la configuración nativa en otro proyecto, parte del archivo RVT o RTE del equipo.
 - Conserva la organización del Navegador, las disciplinas, la agrupación, los nombres y las vistas existentes, incluidas las vistas de anteproyecto, arquitectura, estructura, coordinación e instalaciones. Conserva las plantillas de vista, filtros, parámetros de clasificación, familias, tipos, niveles y ejes de referencia, cajetines, láminas y cuadros existentes. Aplica cambios a esos recursos únicamente cuando el usuario indique qué recurso quiere modificar.
-- Trabaja en un proyecto creado desde el RTE si el encargo es nuevo. En un RVT existente, reutiliza las vistas como referencia. Si el encargo requiere variar la escala, el recorte, los filtros, la visibilidad, las anotaciones o la ubicación en lámina, crea o duplica una vista de trabajo compatible con el grupo existente y verifica que el cambio quede en ella. Si hay que modificar una configuración compartida, duplica primero el recurso correspondiente cuando Revit lo permita. Coloca las vistas nuevas en láminas nuevas salvo que se solicite actualizar láminas existentes.
+- Trabaja en un proyecto creado desde el RTE si el encargo es nuevo. En un RVT existente, usa las vistas del Navegador como espacio principal de trabajo. Si el encargo requiere variar la escala, el recorte, los filtros, la visibilidad, las anotaciones o la ubicación en lámina, crea o duplica una vista de trabajo compatible con el grupo existente y verifica que el cambio quede en ella. Si hay que modificar una configuración compartida, duplica primero el recurso correspondiente cuando Revit lo permita. Coloca las vistas nuevas en láminas nuevas salvo que se solicite actualizar láminas existentes.
 - En la captura, Arquitectura contiene `00- ANTEPROYECTOS`, `01- PLANOS ARQUITECTONICOS` y `02- PLANOS ESTRUCTURALES`. Entre las vistas visibles hay plantas NPT, NVC y NVC-1, un plano de cielo raso, plantas arquitectónicas amobladas y acotadas, y alzados. También se ven Coordinación con vistas 3D y detalles de losa, Electricidad y Fontanería. Lee los nombres completos, las ramas plegadas y la clasificación en el RVT o RTE cuando sean necesarios. Conserva los nombres y grupos tal como estén definidos allí.
 - Antes y después de una intervención, comprueba las ramas, vistas y recursos directamente afectados con el acceso disponible. Si solo está disponible `revit-local`, informa qué partes de la organización del Navegador o configuración de vistas requieren inspección en Revit.
+
+## Trabaja en las vistas del Navegador
+
+Para cada tarea, identifica, abre o sitúa el trabajo en las vistas existentes que correspondan. Léelas y verifica su disciplina, clasificación, nivel y alcance cuando tengas acceso. Los nombres de la captura son ejemplos del equipo. Usa los nombres exactos del proyecto. Elige la vista según el trabajo:
+
+| Trabajo | Vista existente de referencia |
+| --- | --- |
+| Distribución inicial y recorridos | Arquitectura → 00- ANTEPROYECTOS → Planos de planta del nivel correspondiente. |
+| Muros, puertas, ventanas y cotas | Arquitectura → 01- PLANOS ARQUITECTONICOS → planta acotada de PB o PA. Contrasta uso, mobiliario y giros en la planta amoblada disponible. |
+| Fachada y tratamiento de vanos | Arquitectura → 01- PLANOS ARQUITECTONICOS → elevación frontal. Revisa las elevaciones laterales o posterior afectadas. |
+| Escalera de dos plantas | Plantas PB y PA y corte existente que muestre tramos, desembarco y hueco de losa. Si no existe un corte adecuado, crea uno de trabajo en la rama compatible cuando sea necesario. |
+| Volumen y coordinación | Coordinación → Vistas 3D → `03 - Vista general vivienda` o `{3D}`, según lo disponible. Usa los detalles de losa para revisar encuentros cuando correspondan. |
+| Cielo raso o cubierta | Planos de techo del nivel y, si corresponde, `PLANTA DE CIELO RASO`. |
+
+Para modelar, usa las vistas existentes como contexto de trabajo y verifica el resultado en las otras vistas relacionadas. Las ediciones de elementos BIM afectan el modelo y se reflejan donde sean visibles, incluso cuando se ejecutan desde una copia de vista. Los cambios de presentación que deban mantenerse aislados, como filtros, escalas, recortes o anotaciones auxiliares, van en una vista de trabajo nueva o duplicada solo cuando corresponda. Conserva las vistas y su configuración original, y evita crear duplicados de rutina. Si la herramienta disponible no puede activar o mostrar vistas, identifica las vistas de referencia y trabaja con las plantas, alzados, cortes y capturas correspondientes cuando estén disponibles.
+
 
 ## Formato y cajetín
 

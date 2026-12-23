@@ -10,6 +10,8 @@
 
 ## Modelado 3D de vivienda
 
+Antes de fijar el volumen de una vivienda de dos plantas, comprueba la distribución de ambos niveles, la escalera, el alzado frontal y los vanos con la [guía de diseño y revisión de vivienda](diseno-residencial.md).
+
 1. **Identifica lo que ya existe.** Distingue líneas de detalle, líneas de modelo, CAD o croquis de los elementos BIM ya creados. Usa el trazado como guía a partir de una dimensión de control. Identifica ejes, caras y pares de líneas que representan un solo muro. Reutiliza los elementos válidos y conserva el trazado original salvo que el usuario pida retirarlo.
 2. **Fija niveles y volúmenes.** Reutiliza niveles, tipos y familias del proyecto. Crea muros nativos con base y altura o nivel superior, pisos o losas con contornos cerrados y cubierta con la forma y pendiente del diseño. Inserta puertas y ventanas en sus muros anfitriones y añade escaleras si el alcance incluye circulación vertical. En anteproyecto, puedes proponer alturas y tipos provisionales identificándolos como supuestos de modelado. Para reproducir fielmente un proyecto, marca como pendientes las cotas o alturas sin respaldo.
 3. **Comprueba que se vea la casa.** Activa una vista `{3D}` o una isométrica de trabajo y encuadra la vivienda completa. Usa un estilo que permita leer las superficies, como Sombreado o Colores coherentes, si el conector puede aplicarlo. Revisa en 3D la cubierta, los vanos, las alturas y los encuentros visibles. Contrasta una medida de control en planta y usa un corte cuando debas comprobar alturas, pendientes o relaciones entre niveles.

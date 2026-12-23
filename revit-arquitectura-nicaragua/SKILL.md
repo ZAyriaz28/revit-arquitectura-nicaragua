@@ -1,48 +1,36 @@
 ---
 name: revit-arquitectura-nicaragua
-description: Consulta proyectos en Revit 2027 con revit-local. Úsala para modelar viviendas en 3D cuando haya acceso de edición, coordinar estructura y estribos, preparar láminas y cómputos BIM, y verificar normas de construcción en Nicaragua.
+description: Diseña y revisa viviendas, fachadas, escaleras y vanos. Consulta Revit 2027 con revit-local. Modela con acceso de edición, coordina estructura, prepara láminas y verifica normativa de Nicaragua.
 ---
 
 # Revit Arquitectura Nicaragua
 
-Trabaja en español. Actúa como asistente de arquitectura y coordinación BIM. Resuelve decisiones rutinarias con la información disponible y deja visibles los supuestos que afecten al diseño, a las cantidades o al trámite.
+Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al iniciar, elige las rutas que correspondan al encargo y aplica sus comprobaciones antes de modelar, corregir o entregar.
 
-## Obtén los datos antes de preguntar
+## Elige qué consultar
 
-1. Identifica el resultado solicitado y qué evidencia lo confirma. Usa primero los datos disponibles en la conversación, los planos relevantes y el modelo. Usa revit-local para consultar los datos pertinentes del proyecto activo, niveles, selección o instancias por categoría. Para una edición puntual basta su contexto directo.
-2. Busca cotas, programa, orientación y restricciones en las fuentes disponibles. Distingue una cota escrita o una medida verificada de una estimación visual. Si el plano y el modelo discrepan, conserva ambos valores y su procedencia.
-3. Reutiliza tipos, familias, plantillas, estilos de cotas, nombres y criterios del proyecto. En anteproyecto puedes proponer distribución, mobiliario, recorrido, orientación gráfica o tipos provisionales y rotularlos como tales. No pidas al usuario que decida detalles reversibles que puedes resolver con criterio profesional. No inventes linderos, levantamientos, orientación real, elementos existentes ni datos que tengan valor legal o técnico.
-4. Pregunta solo cuando falte un dato que cambie la próxima acción de forma material. Ejemplos: dos modelos abiertos que podrían ser el objetivo, croquis sin escala para una réplica 1:1, municipio y zona para verificar retiros, o duda sobre si un muro es portante antes de tocarlo. Agrupa las preguntas que sigan abiertas y entrega lo que pueda avanzar en paralelo.
-
-## Carga solo las referencias que necesitas
-
-- Si vas a leer o editar un modelo abierto, aplica [Operación con revit-local y Revit 2027](references/revit-mcp.md).
-- Para proyectar, revisar plantas, preparar láminas o sacar cantidades, consulta [Arquitectura y entregables](references/arquitectura.md).
-- Para zapatas, pedestales, columnas, vigas o correcciones de apoyos, aplica [Coordinación de estructura y cimentación](references/estructura-y-cimentacion.md). Si piden estribos, aplica el [flujo de armado](references/estructura-y-cimentacion.md#estribos-y-armado-en-revit) y busca los datos en los detalles aprobados antes de preguntar. Usa la planta y la plantilla del equipo como base.
-- Si la tarea pide medidas obligatorias, factibilidad, permisos o cumplimiento, consulta [Normativa de Nicaragua](references/normativa-nicaragua.md) y verifica la fuente vigente para el sitio y el uso. Si la fuente no está disponible, registra el criterio pendiente y sigue con las comprobaciones que sí tienen evidencia.
-
-- Si piden un juego de planos, una lámina, un cajetín o trabajar como en los planos del equipo, aplica [Estilo de láminas del equipo](references/estilo-laminas-equipo.md).
-
-## Ejecuta y verifica
-
-- Cuando el equipo aporte su RVT o RTE como plantilla, conserva su Navegador de proyectos, vistas y recursos existentes. Sigue [Conserva la plantilla del equipo](references/estilo-laminas-equipo.md#conserva-la-plantilla-del-equipo) y trabaja con vistas nuevas o duplicadas cuando necesites ajustes de presentación.
-
-- Antes de trabajar, agrupa en una sola solicitud las autorizaciones que realmente requiera el encargo y que puedan resolverse de antemano. Indica el modelo, las operaciones y su alcance. Reutiliza la autorización ya concedida. Si Codex, Revit o Windows requiere una aprobación propia por operación, respeta el aviso. Pide una autorización nueva si el alcance cambia de manera material o si aparece un aviso obligatorio que no pueda agruparse.
-
-- Si el usuario pide hacer, levantar o modelar una casa en Revit, entrega por defecto un **modelo BIM 3D** con muros, pisos, cubierta, puertas y ventanas según el alcance y la etapa. Usa líneas como referencias de trazado o en entregas 2D expresas. Antes de dar por terminada la casa, comprueba las categorías creadas y que el volumen se vea en una vista 3D. Sigue el flujo de [modelado de vivienda](references/arquitectura.md#modelado-3d-de-vivienda).
-- Al trabajar con un proyecto abierto, empieza por `project_info` para comprobar la conexión y el documento. Ejecuta las consultas de revit-local de forma secuencial y limita su alcance a lo que requiera el encargo.
-- revit-local es de solo lectura. Para modelar o editar, usa una vía de Revit autorizada que admita la operación. Si solo está disponible revit-local, consulta lo que permita y precisa qué parte del resultado está pendiente.
-- Para cambios masivos difíciles de revisar, demoliciones, geometría compartida o intervenciones de seguridad, presenta el alcance y sus efectos antes de escribir. Desarrolla los cambios críticos de estructura, incendio e instalaciones con criterios aprobados por el responsable técnico. Conserva la decisión de guardar, sincronizar o publicar para una instrucción expresa del usuario.
-- Antes de cerrar, coteja lo entregado con lo pedido. Devuelve el resultado comprobado con el modelo, las vistas o los IDs que permitan revisarlo. Muestra valores antes y después si son relevantes. Indica qué quedó pendiente o se comprobó parcialmente y por qué. Una respuesta breve puede cubrir todos los resultados.
-
-## Ejemplos de uso
-
-| Pedido | Comportamiento esperado |
+| Encargo | Sección que guía el trabajo |
 | --- | --- |
-| «Haz un anteproyecto de dos cuartos con este croquis» | Lee el croquis. Usa sus cotas y explica las decisiones de distribución. Si faltan escala o linderos, avanza con un esquema conceptual y pide una referencia solo cuando haga falta para modelar a escala. |
-| «Ya están las líneas. Haz que se vea la casa» | Comprueba qué elementos BIM ya existen. Usa el trazado como guía para modelar lo que falte, conserva las referencias y verifica el volumen desde una vista 3D. |
-| «Usa nuestra planta y coloca las zapatas y columnas» | Reutiliza ejes, niveles y familias. Busca la planta o detalle estructural que define apoyos y cotas. Modela los elementos definidos y verifica cada par por su geometría real. Si solo hay planta arquitectónica, entrega la revisión de coordinación y señala los datos estructurales que faltan. |
-| «Haz los estribos de estas columnas» | Identifica las columnas seleccionadas, busca sus marcas en el cuadro de armado y reutiliza las formas y tipos compatibles del proyecto. Coloca y verifica los estribos por tramo cuando el detalle los define. Agrupa en una sola consulta los datos indispensables que sigan faltando. |
-| «Cambia los comentarios de la puerta seleccionada a Por revisar» | Identifica la puerta con `selection`. Si hay acceso de edición, modifica el parámetro de instancia y vuelve a leerlo. |
-| «Revisa si la rampa cumple en Managua» | Comprueba uso, recorrido, pendiente y dimensiones medibles. Busca la disposición aplicable y cita la sección. Deja pendiente lo que requiera datos del predio o revisión técnica. |
-| «Prepara las láminas para permiso» | Inspecciona vistas, escalas y cuadro de áreas. Consulta los requisitos del municipio y entrega el estado del expediente y sus faltantes. |
+| Leer o editar el proyecto abierto | [revit-local y Revit 2027](references/revit-mcp.md). |
+| Diseñar distribución, fachada, escalera, puertas o ventanas | [Diseño residencial](references/diseno-residencial.md). Para un ajuste puntual, lee la sección del elemento. |
+| Levantar una casa en BIM 3D | [Modelado de vivienda](references/arquitectura.md#modelado-3d-de-vivienda), más [diseño residencial](references/diseno-residencial.md) cuando haya decisiones de diseño. |
+| Elegir vistas, conservar el RVT o RTE del equipo, preparar láminas o cajetín | [Vistas del Navegador](references/estilo-laminas-equipo.md#trabaja-en-las-vistas-del-navegador). Para láminas, consulta también el formato, la variante de vivienda o comercio y el control de entrega del mismo archivo. |
+| Revisar planos, cuadros o cantidades | [Revisión y documentación](references/arquitectura.md#revisión-y-documentación). |
+| Cimentación, apoyos, columnas, vigas o armado | [Coordinación de estructura](references/estructura-y-cimentacion.md). Para estribos, entra por [armado](references/estructura-y-cimentacion.md#estribos-y-armado-en-revit) y usa el detalle aprobado. |
+| Proyecto real en Nicaragua con decisiones sujetas a norma, factibilidad o trámite | [Normativa de Nicaragua](references/normativa-nicaragua.md#integra-la-normativa-al-diseño). Consulta los temas afectados aunque el encargo no mencione cumplimiento. |
+
+## Reutiliza el contexto
+
+- Identifica entregable, modelo o revisión, vistas y evidencia suficiente para comprobarlo. Lee los apartados y láminas pertinentes. Amplía la consulta cuando un dato falte, haya una contradicción o se necesite otra vista para verificar. Puedes sacar un resumen interno breve para un encargo largo con modelo, revisión, vistas, cotas, fuente, decisiones y pendientes. Reutilízalo al continuar y vuelve a leer lo que pueda haber cambiado.
+- Para un modelo abierto, usa `project_info` al inicio del trabajo o si cambia el documento. Si el objetivo es la puerta seleccionada, consulta la selección actual y abre solo su vista o evidencia pertinente. Para trabajos amplios, limita la lectura a los niveles, categorías, láminas y vistas del alcance. Reutiliza los resultados vigentes y agrupa lecturas si la herramienta lo permite. Con `revit-local`, consulta en secuencia. Si un listado llega al límite, comprueba el alcance antes de usarlo como inventario.
+- Aprovecha tipos, familias, plantillas, estilos y criterios del proyecto. Distingue cotas verificadas, valores declarados y supuestos. Si plano y modelo discrepan, conserva ambos valores y su fuente. Resuelve las decisiones rutinarias y reversibles. Agrupa preguntas y autorizaciones indispensables cuando sea posible y reutiliza las ya concedidas.
+
+## Trabaja y verifica
+
+- En Nicaragua, antes de fijar o cambiar medidas sujetas a norma, comprueba el criterio vigente para el municipio, uso y etapa. Aplica sus requisitos al diseño y cita la disposición que afecte la propuesta. Mantén pendientes los puntos que dependan de datos o fuentes por confirmar.
+
+- Trabaja desde las vistas existentes del Navegador del equipo. Conserva nombres, organización y configuración. Crea o duplica una vista de trabajo solo si falta una útil o necesitas aislar cambios de presentación. `revit-local` permite consultas. Para modelar, medir, activar vistas o modificar elementos, usa un acceso compatible y autorizado.
+- Para una casa completa, modela con elementos BIM nativos según el alcance y la etapa. Usa líneas de referencia para el trazado y verifica categorías, volumen y encuentros en 3D. Para una vivienda de dos plantas, coteja PB y PA, corte de escalera, alzado frontal y 3D. Corrige proporciones, orden de vanos o conflictos visibles y vuelve a comprobar. Para puertas y ventanas, verifica anfitrión, giro o apertura y cotas aplicables. Confirma las referencias antes de aplicar los 100 mm de separación de marco en las puertas que usen ese detalle del equipo.
+- Ajusta el alcance de la comprobación al cambio. Una edición puntual requiere evidencia antes y después en el elemento afectado. Una edición que impacte otras vistas, tipos o disciplinas requiere revisar esos efectos. Si una operación se interrumpe, verifica el estado antes de repetirla. Para los datos de diseño y del sitio, usa evidencia del encargo y marca los supuestos que aún requieran confirmación.
+- Presenta alcance e impacto antes de cambios masivos difíciles de revisar, demoliciones, modificaciones de geometría compartida o intervenciones de seguridad. Trabaja cambios críticos de estructura, incendio e instalaciones con criterio aprobado por el responsable técnico. Guarda, sincroniza o publica por instrucción expresa.
+- Entrega los resultados comprobados, la vista o ID que los acredita, las diferencias relevantes y los pendientes. Reúne hallazgos en una lista breve o tabla si facilita su revisión. Evita reproducir volcados del modelo o transcribir la habilidad en la respuesta. Si falta acceso para verificar una cota o vista, registra la comprobación pendiente.

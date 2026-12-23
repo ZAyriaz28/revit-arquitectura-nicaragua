@@ -2,6 +2,21 @@
 
 Fuentes iniciales revisadas el **22 de diciembre de 2026**, hora de Nicaragua. Usa este índice para localizar los textos aplicables y comprueba su vigencia al responder cada consulta. Las condiciones del predio se verifican con la alcaldía y, según el caso, con la autoridad sectorial.
 
+## Integra la normativa al diseño
+
+En proyectos reales de Nicaragua, usa esta ruta antes de fijar decisiones sujetas a normativa, aunque el usuario solo pida diseñar o modificar. Consulta los temas afectados y reutiliza las verificaciones que sigan vigentes para el mismo sitio, uso y revisión.
+
+| Decisión de diseño | Qué contrastar cuando aplique |
+| --- | --- |
+| Implantación, ampliación o volumen | Uso permitido, retiros, ocupación, altura, servidumbres y restricciones del predio. |
+| Distribución, fachada y vanos | Habitabilidad, iluminación y ventilación, condiciones de fachada o predio y requisitos de accesibilidad o evacuación según el uso. |
+| Escaleras, accesos y circulaciones | Ancho libre, huella, contrahuella, descansos, gálibo, barandas y ruta de evacuación o accesibilidad según el tipo de obra. Verifica qué criterio aplica antes de usar valores. |
+| Cambios de estructura o instalaciones | Disposiciones de la especialidad y criterios confirmados por el responsable técnico. |
+| Láminas para trámite | Requisitos del municipio, índice de hojas, documentación complementaria y responsables. |
+
+Obtén municipio, zona y uso de los archivos o el modelo primero. Si el dato que falta condiciona una conclusión, anótalo y continúa con las decisiones que sí estén sustentadas. En anteproyecto, deja identificados los supuestos que requieran verificación. Cuando la norma afecte una medida o ubicación, cita el artículo, numeral o tabla y señala dónde se comprobó en el plano o modelo. Si no puedes verificar el texto oficial, deja el criterio pendiente y evita presentar la medida como un mínimo obligatorio. Registra por separado las preferencias del equipo, como los 100 mm de separación de marcos, y las exigencias verificadas de la autoridad competente.
+
+
 ## Fuentes de partida
 
 | Tema | Qué comprobar | Fuente |
