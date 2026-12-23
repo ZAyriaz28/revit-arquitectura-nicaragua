@@ -2,7 +2,7 @@
 
 Skill en español para trabajar con **Revit 2027 en Windows** desde **Codex** o **Claude**. Usa la planta, la plantilla y las familias del proyecto para modelar viviendas en 3D, comprobar encuentros entre zapatas y columnas, preparar documentación y consultar normativa nicaragüense.
 
-**Versión 1.6** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.6/revit-arquitectura-nicaragua-v1.6.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
+**Versión 1.7** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.7/revit-arquitectura-nicaragua-v1.7.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
 
 ## Ejemplo de vivienda de dos plantas
 
@@ -11,6 +11,13 @@ Anteproyecto para un lote de 10 × 20 m. Las dos vistas corresponden al mismo mo
 ![Vista de tres cuartos del acceso y la fachada de la vivienda](docs/images/vivienda-modelo-y-fachada.png)
 
 ![Vista posterior de la vivienda con salida al patio](docs/images/vivienda-10x20-patio.png)
+
+### Planos de la vivienda en SVG
+
+Láminas A1 horizontales a escala 1:50, preparadas a partir del modelo IFC. Abre los archivos SVG para ver las cotas y los textos a mayor tamaño.
+
+- [Lámina 01 · Plantas baja y alta, amobladas y acotadas](docs/planos/casa-10x20-lamina-01.svg)
+- [Lámina 02 · Fachada frontal y corte por la escalera](docs/planos/casa-10x20-lamina-02.svg)
 
 ## Empieza aquí
 
@@ -39,7 +46,7 @@ flowchart LR
 | Coordinar zapatas y columnas | Parte del plano estructural y de la plantilla existente. Comprueba qué apoyo corresponde a cada columna, sus cotas y el encuentro en corte o por geometría. Si hay pedestal, revisa los dos encuentros. |
 | Modelar estribos por tramo | Busca el detalle aprobado y los tipos de armadura de la plantilla. Si el MCP admite armadura nativa, coloca los conjuntos en su anfitrión y verifica recubrimiento, separación, cantidades y extremos de cada zona. |
 | Revisar arquitectura | Busca datos en el modelo y en los planos antes de preguntar. Revisa circulaciones, medidas útiles, iluminación, ventilación y coordinación según la tarea. |
-| Preparar láminas y cantidades | Usa las vistas, convenciones y fases del modelo. Comprueba escalas, cuadros de áreas, categorías, unidades y alcance de los recuentos. |
+| Preparar planos y láminas | Prepara plantas amobladas y acotadas, alzados y cortes. Con acceso de edición entrega vistas y láminas nativas de Revit. Desde IFC entrega SVG vectorial. |
 | Consultar requisitos en Nicaragua | Localiza la norma por municipio, uso y etapa. Cita la fuente, verifica su vigencia para el caso y señala qué datos siguen pendientes. |
 
 Para trabajar con el modelo, el asistente reutiliza los datos vigentes y agrupa las autorizaciones del encargo que puedan resolverse de antemano. Después de editar, lee los elementos afectados y comprueba lo solicitado. Si falta una comprobación, explica qué evidencia quedó pendiente.
@@ -48,7 +55,7 @@ Para trabajar con el modelo, el asistente reutiliza los datos vigentes y agrupa 
 
 ### Opción rápida con PowerShell en Windows
 
-Abre **Windows PowerShell** en la computadora donde usarás Codex. Pega este bloque completo y presiona **Enter**. El bloque instala o actualiza la versión 1.6 desde GitHub en el perfil de Windows que lo ejecuta. Puedes ejecutarlo desde cualquier directorio.
+Descarga el ZIP de la [versión 1.7](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.7) con una cuenta que tenga acceso al repositorio o usa una copia del ZIP que te compartieron. Abre **Windows PowerShell** con el usuario de Codex. Pega el bloque completo y, cuando lo pida, indica la ruta del ZIP de la v1.7.
 
 ```powershell
 $skills = Join-Path $env:USERPROFILE '.agents\skills'
@@ -56,16 +63,13 @@ $destino = Join-Path $skills 'revit-arquitectura-nicaragua'
 $archivo = Join-Path $destino 'SKILL.md'
 $yaInstalada = Test-Path -LiteralPath $archivo -PathType Leaf
 
-$zip = Join-Path $env:TEMP 'revit-arquitectura-nicaragua-v1.6.zip'
-$url = 'https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.6/revit-arquitectura-nicaragua-v1.6.zip'
-
-Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing -ErrorAction Stop
+$zip = (Read-Host 'Pega la ruta completa del ZIP de la v1.7').Trim('"')
 Expand-Archive -LiteralPath $zip -DestinationPath $skills -Force -ErrorAction Stop
 
 if ($yaInstalada) {
-    Write-Host "Skill actualizada a v1.6 en $destino"
+    Write-Host "Skill actualizada a v1.7 en $destino"
 } else {
-    Write-Host "Skill v1.6 instalada en $destino"
+    Write-Host "Skill v1.7 instalada en $destino"
 }
 ```
 
@@ -88,7 +92,7 @@ Cuando termine, abre un chat nuevo de **Codex** y escribe `$revit-arquitectura-n
 
 ## Instalación en Claude Desktop y Cowork
 
-1. Descarga `revit-arquitectura-nicaragua-v1.6.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.6). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
+1. Descarga `revit-arquitectura-nicaragua-v1.7.zip` de la [publicación en GitHub](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/tag/v1.7). Para este método, conserva el ZIP intacto. El botón **Code → Download ZIP** de GitHub descarga el repositorio completo con otra estructura.
 2. En Claude, abre **Plugins → Add → Upload plugin** y selecciona el ZIP. Si tu interfaz muestra el menú anterior, usa **Customize → Skills → + → Create skill → Upload a skill**.
 3. Si no aparece la opción, revisa **Settings → Capabilities → Create and edit files**. En versiones anteriores se llama **Code execution and file creation**. Si usas una cuenta administrada y la opción sigue oculta, consulta los ajustes de skills de tu organización.
 4. Comprueba que esté habilitada. En una conversación nueva puedes pedir **«Usa la skill `revit-arquitectura-nicaragua`»**.
@@ -137,7 +141,7 @@ Contrasta el título y la vista con lo que muestra Revit. Si el servidor está r
 
 ![Corte isométrico del terreno con una columna que apoya sobre un pedestal y una zapata aislada](docs/images/encuentro-columna-pedestal-zapata.png)
 
-*Ilustración conceptual generada para mostrar los dos encuentros que se comprueban en el modelo. Las cotas, dimensiones y detalles de una obra se toman del diseño estructural aprobado.*
+*Vista sombreada exportada desde Open IFC Viewer a partir de un IFC de demostración. Muestra la columna, el pedestal y la zapata aislada. Los detalles de obra se toman del diseño estructural aprobado.*
 
 > Usa el plano estructural aprobado y la plantilla actual. Revisa cada apoyo por eje y nivel. Muéstrame en corte dónde queda una columna suspendida, desplazada o sin apoyo definido. Corrige solo los encuentros con cotas y detalles suficientes. Dame los IDs de los elementos verificados y los pendientes.
 
@@ -145,9 +149,9 @@ Contrasta el título y la vista con lo que muestra Revit. Si el servidor está r
 
 ### Estribos en una columna o viga
 
-![Ilustración de una columna de concreto abierta para mostrar estribos resaltados alrededor de las barras verticales](docs/images/estribos-columna.png)
+![Vista IFC de los estribos alrededor de las barras longitudinales en concreto seccionado](docs/images/estribos-columna.png)
 
-*Ilustración generada para identificar visualmente los estribos. La geometría del cierre, el recubrimiento y la distribución se leen en el detalle de armado del proyecto.*
+*Vista sombreada exportada desde Open IFC Viewer a partir de un IFC de demostración. Los estribos están en naranja y las barras longitudinales en gris oscuro. La forma, separación y recubrimiento de obra se toman del detalle aprobado.*
 
 > Haz los estribos de las columnas seleccionadas según el detalle de armado aprobado. Usa las formas y tipos que correspondan en nuestra plantilla. Revisa qué armadura existe, modela lo que falta y verifica anfitrión, recubrimiento, separación y cantidad por tramo. Si un dato indispensable no está en el modelo ni en los planos, dime cuál y a qué tramo afecta.
 

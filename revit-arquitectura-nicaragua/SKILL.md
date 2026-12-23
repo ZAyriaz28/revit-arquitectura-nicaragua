@@ -14,7 +14,7 @@ Trabaja en español. Usa esta habilidad como procedimiento de trabajo. Al inicia
 | Leer o editar el proyecto abierto | [revit-local y Revit 2027](references/revit-mcp.md). |
 | Diseñar distribución, fachada, escalera, puertas o ventanas | [Diseño residencial](references/diseno-residencial.md). Para un ajuste puntual, lee la sección del elemento. |
 | Levantar una casa en BIM 3D | [Modelado de vivienda](references/arquitectura.md#modelado-3d-de-vivienda), más [diseño residencial](references/diseno-residencial.md) cuando haya decisiones de diseño. |
-| Elegir vistas, conservar el RVT o RTE del equipo, preparar láminas o cajetín | [Vistas del Navegador](references/estilo-laminas-equipo.md#trabaja-en-las-vistas-del-navegador). Para láminas, consulta también el formato, la variante de vivienda o comercio y el control de entrega del mismo archivo. |
+| Elegir vistas, conservar el RVT o RTE del equipo, preparar láminas o cajetín | [Vistas del Navegador](references/estilo-laminas-equipo.md#trabaja-en-las-vistas-del-navegador). Para láminas, consulta el estilo y las opciones de entrega editable o vectorial del mismo archivo. |
 | Revisar planos, cuadros o cantidades | [Revisión y documentación](references/arquitectura.md#revisión-y-documentación). |
 | Cimentación, apoyos, columnas, vigas o armado | [Coordinación de estructura](references/estructura-y-cimentacion.md). Para estribos, entra por [armado](references/estructura-y-cimentacion.md#estribos-y-armado-en-revit) y usa el detalle aprobado. |
 | Proyecto real en Nicaragua con decisiones sujetas a norma, factibilidad o trámite | [Normativa de Nicaragua](references/normativa-nicaragua.md#integra-la-normativa-al-diseño). Consulta los temas afectados aunque el encargo no mencione cumplimiento. |

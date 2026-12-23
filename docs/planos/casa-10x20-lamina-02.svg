@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841mm" height="594mm" viewBox="0 0 841 594" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="titulo"><title id="titulo">Vivienda 10 × 20 m · Fachada frontal y corte por escalera</title><rect width="841" height="594" fill="#fff"/>
+<rect x="9" y="9" width="823" height="576" stroke="#202427" fill="none" stroke-width="0.48"/>
+<rect x="13" y="13" width="815" height="568" stroke="#202427" fill="none" stroke-width="0.27"/>
+<line x1="724" y1="13" x2="724" y2="581" stroke="#202427" stroke-width="0.48"/>
+<text x="729" y="28" text-anchor="start" font-size="3.35" fill="#202427" font-weight="bold">ARQUITECTURA</text>
+<text x="729" y="40" text-anchor="start" font-size="6.7" fill="#202427" font-weight="bold">VIVIENDA 10 × 20</text>
+<text x="729" y="49" text-anchor="start" font-size="3.2" fill="#5f6870">ANTEPROYECTO</text>
+<rect x="727" y="58" width="98" height="51" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="58" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="62.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">INFORMACIÓN DEL PROYECTO</text>
+<text x="731" y="70" text-anchor="start" font-size="2.65" fill="#202427">PROYECTO  Vivienda unifamiliar</text>
+<text x="731" y="74.7" text-anchor="start" font-size="2.65" fill="#202427">LOTE  10.00 × 20.00 m</text>
+<text x="731" y="79.4" text-anchor="start" font-size="2.65" fill="#202427">NIVELES  Planta baja y planta alta</text>
+<text x="731" y="84.1" text-anchor="start" font-size="2.65" fill="#202427">PROPIETARIO  Por definir</text>
+<text x="731" y="88.8" text-anchor="start" font-size="2.65" fill="#202427">UBICACIÓN  Por definir</text>
+<rect x="727" y="114" width="98" height="100" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="114" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="118.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">MICROLOCALIZACIÓN</text>
+<text x="731" y="126" text-anchor="start" font-size="2.65" fill="#202427">Municipio y orientación real por definir.</text>
+<rect x="756" y="135" width="30" height="60" stroke="#202427" fill="#ffffff" stroke-width="0.4"/>
+<rect x="759.3" y="146.4" width="23.4" height="37.2" stroke="#202427" fill="#eee8de" stroke-width="0.27"/>
+<line x1="751" y1="195" x2="791" y2="195" stroke="#396783" stroke-width="0.38"/>
+<text x="771" y="200" text-anchor="middle" font-size="2.4" fill="#396783">FRENTE DEL LOTE</text>
+<text x="802" y="155" text-anchor="middle" font-size="2.4" fill="#5f6870">ESQUEMA</text>
+<rect x="727" y="219" width="98" height="44" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="219" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="223.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">DATOS GENERALES</text>
+<text x="731" y="231" text-anchor="start" font-size="2.65" fill="#202427">Etapa  Anteproyecto arquitectónico</text>
+<text x="731" y="235.7" text-anchor="start" font-size="2.65" fill="#202427">Fuente  casa-10x20.ifc</text>
+<text x="731" y="240.4" text-anchor="start" font-size="2.65" fill="#202427">Unidades de dibujo  Metros</text>
+<rect x="727" y="268" width="98" height="32" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="268" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="272.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">FIRMAS</text>
+<line x1="735" y1="286" x2="770" y2="286" stroke="#5f6870" stroke-width="0.18"/>
+<line x1="784" y1="286" x2="819" y2="286" stroke="#5f6870" stroke-width="0.18"/>
+<text x="752" y="292" text-anchor="middle" font-size="2.3" fill="#202427">DISEÑO</text>
+<text x="802" y="292" text-anchor="middle" font-size="2.3" fill="#202427">REVISIÓN</text>
+<rect x="727" y="305" width="98" height="135" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="305" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="309.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">CONTENIDO DE LÁMINA</text>
+<text x="731" y="317" text-anchor="start" font-size="2.65" fill="#202427">01  Elevación arquitectónica frontal</text>
+<text x="731" y="321.7" text-anchor="start" font-size="2.65" fill="#202427">02  Corte longitudinal A-A por escalera</text>
+<text x="731" y="408" text-anchor="start" font-size="2.6" fill="#5f6870">Geometría tomada del IFC. Ubicación,</text>
+<text x="731" y="412.3" text-anchor="start" font-size="2.6" fill="#5f6870">retiros y requisitos municipales pendientes</text>
+<text x="731" y="416.6" text-anchor="start" font-size="2.6" fill="#5f6870">de verificar.</text>
+<rect x="727" y="445" width="98" height="44" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="445" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="449.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">IMPRESIÓN</text>
+<text x="731" y="457" text-anchor="start" font-size="2.65" fill="#202427">Formato  A1 horizontal</text>
+<text x="731" y="461.7" text-anchor="start" font-size="2.65" fill="#202427">Escala  Como se indica</text>
+<text x="731" y="466.4" text-anchor="start" font-size="2.65" fill="#202427">Imprimir al 100 % para conservar escala.</text>
+<text x="731" y="471.1" text-anchor="start" font-size="2.65" fill="#202427">Fecha  23/12/2026</text>
+<rect x="727" y="494" width="98" height="36" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="727" y="494" width="98" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="730" y="498.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">ARCHIVOS / DISCIPLINA</text>
+<text x="731" y="506" text-anchor="start" font-size="2.65" fill="#202427">IFC / SVG</text>
+<text x="731" y="510.7" text-anchor="start" font-size="2.65" fill="#202427">A  Arquitectura</text>
+<rect x="727" y="535" width="98" height="43" stroke="#202427" fill="none" stroke-width="0.5"/>
+<text x="732" y="544" text-anchor="start" font-size="3" fill="#202427" font-weight="bold">N.º DE LÁMINA</text>
+<text x="732" y="572" text-anchor="start" font-size="22" fill="#202427" font-weight="bold">02/02</text>
+<line x1="13" y1="287" x2="724" y2="287" stroke="#adb1b2" stroke-width="0.23" stroke-dasharray="3.5 1.8"/>
+<line x1="478" y1="13" x2="478" y2="287" stroke="#adb1b2" stroke-width="0.23" stroke-dasharray="3.5 1.8"/>
+<rect x="127" y="204" width="156" height="3.6" stroke="#515960" fill="#d8d5cc" stroke-width="0.24"/>
+<rect x="127" y="144" width="156" height="60" stroke="#515960" fill="#eee8de" stroke-width="0.24"/>
+<rect x="127" y="84" width="156" height="60" stroke="#515960" fill="#eee8de" stroke-width="0.24"/>
+<rect x="126" y="78" width="158" height="6" stroke="#515960" fill="#e2ded3" stroke-width="0.24"/>
+<rect x="127" y="144" width="156" height="3.6" stroke="#515960" fill="#d7d0c0" stroke-width="0.24"/>
+<rect x="144" y="159.2" width="50" height="33.6" stroke="#282b2d" fill="#282b2d" stroke-width="0.24"/>
+<rect x="144.9" y="160.1" width="48.2" height="32" stroke="#515960" fill="#bdced9" stroke-width="0.16"/>
+<rect x="168.56" y="159.2" width="0.88" height="33.6" stroke="#282b2d" fill="#282b2d" stroke-width="0.12"/>
+<line x1="148.6" y1="188" x2="189.6" y2="164.6" stroke="#d9e6eb" stroke-width="0.27"/>
+<rect x="208" y="161" width="20.4" height="43" stroke="#282b2d" fill="#282b2d" stroke-width="0.24"/>
+<rect x="208.9" y="161.9" width="18.6" height="41.4" stroke="#515960" fill="#ac8667" stroke-width="0.16"/>
+<rect x="241" y="160.2" width="29.4" height="24.6" stroke="#282b2d" fill="#282b2d" stroke-width="0.24"/>
+<rect x="241.9" y="161.1" width="27.6" height="23" stroke="#515960" fill="#bdced9" stroke-width="0.16"/>
+<rect x="255.26" y="160.2" width="0.88" height="24.6" stroke="#282b2d" fill="#282b2d" stroke-width="0.12"/>
+<line x1="245.6" y1="180" x2="266" y2="165.6" stroke="#d9e6eb" stroke-width="0.27"/>
+<rect x="144" y="98.4" width="50" height="27" stroke="#282b2d" fill="#282b2d" stroke-width="0.24"/>
+<rect x="144.9" y="99.3" width="48.2" height="25.4" stroke="#515960" fill="#bdced9" stroke-width="0.16"/>
+<rect x="168.56" y="98.4" width="0.88" height="27" stroke="#282b2d" fill="#282b2d" stroke-width="0.12"/>
+<line x1="148.6" y1="120.6" x2="189.6" y2="103.8" stroke="#d9e6eb" stroke-width="0.27"/>
+<rect x="216" y="98.4" width="49.6" height="27" stroke="#282b2d" fill="#282b2d" stroke-width="0.24"/>
+<rect x="216.9" y="99.3" width="47.8" height="25.4" stroke="#515960" fill="#bdced9" stroke-width="0.16"/>
+<rect x="240.36" y="98.4" width="0.88" height="27" stroke="#282b2d" fill="#282b2d" stroke-width="0.12"/>
+<line x1="220.6" y1="120.6" x2="261.2" y2="103.8" stroke="#d9e6eb" stroke-width="0.27"/>
+<rect x="135.6" y="92.2" width="3.2" height="41" stroke="#515960" fill="#f6f1e7" stroke-width="0.18"/>
+<rect x="200" y="92.2" width="3.2" height="41" stroke="#515960" fill="#f6f1e7" stroke-width="0.18"/>
+<rect x="135.6" y="91.8" width="67.6" height="3.2" stroke="#515960" fill="#f6f1e7" stroke-width="0.18"/>
+<rect x="135.6" y="130.2" width="67.6" height="3" stroke="#515960" fill="#f6f1e7" stroke-width="0.18"/>
+<rect x="205" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="206.5" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="208" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="209.5" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="211" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="212.5" y="90.8" width="0.7" height="44.8" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="212.6" y="95.4" width="56.8" height="2.2" stroke="#515960" fill="#3c4346" stroke-width="0.18"/>
+<rect x="201.2" y="151.4" width="35" height="3.4" stroke="#515960" fill="#3c4346" stroke-width="0.18"/>
+<rect x="203" y="154.7" width="31.6" height="0.7" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="145.8" y="194.8" width="43.2" height="2.4" stroke="#515960" fill="#ac8667" stroke-width="0.18"/>
+<rect x="150" y="197.2" width="2.6" height="6.8" stroke="#515960" fill="#3c4346" stroke-width="0.18"/>
+<rect x="182" y="197.2" width="2.6" height="6.8" stroke="#515960" fill="#3c4346" stroke-width="0.18"/>
+<line x1="111" y1="204" x2="293" y2="204" stroke="#202427" stroke-width="0.42"/>
+<line x1="119" y1="204" x2="293.8" y2="204" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="291.8,202.3 295.8,202.3 293.8,204" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="297.8" y="205" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">±0.00 NPT PB</text>
+<line x1="119" y1="144" x2="293.8" y2="144" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="291.8,142.3 295.8,142.3 293.8,144" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="297.8" y="145" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+3.00 NPT PA</text>
+<line x1="119" y1="84" x2="293.8" y2="84" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="291.8,82.3 295.8,82.3 293.8,84" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="297.8" y="85" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+6.00 CUBIERTA</text>
+<line x1="119" y1="78" x2="293.8" y2="78" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="291.8,76.3 295.8,76.3 293.8,78" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="297.8" y="79" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+6.30 PRETIL</text>
+<line x1="127" y1="204" x2="127" y2="219" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="125.9" y1="218.1" x2="128.1" y2="215.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="283" y1="204" x2="283" y2="219" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="281.9" y1="218.1" x2="284.1" y2="215.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="125.5" y1="217" x2="284.5" y2="217" stroke="#202427" stroke-width="0.16"/>
+<text x="205" y="215.75" text-anchor="middle" font-size="2.65" fill="#202427">7.80</text>
+<line x1="127" y1="78" x2="111" y2="78" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="111.9" y1="79.1" x2="114.1" y2="76.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="127" y1="204" x2="111" y2="204" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="111.9" y1="205.1" x2="114.1" y2="202.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="113" y1="76.5" x2="113" y2="205.5" stroke="#202427" stroke-width="0.16"/>
+<text x="111.7" y="143.862" text-anchor="start" font-size="2.65" fill="#202427" transform="rotate(-90 111.7 143.862)">6.30</text>
+<polygon points="122.3,234 122.192,234.957 121.874,235.866 121.362,236.681 120.681,237.362 119.866,237.874 118.957,238.192 118,238.3 117.043,238.192 116.134,237.874 115.319,237.362 114.638,236.681 114.126,235.866 113.808,234.957 113.7,234 113.808,233.043 114.126,232.134 114.638,231.319 115.319,230.638 116.134,230.126 117.043,229.808 118,229.7 118.957,229.808 119.866,230.126 120.681,230.638 121.362,231.319 121.874,232.134 122.192,233.043" stroke="#202427" fill="#ffffff" stroke-width="0.24"/>
+<polygon points="121.34,234 121.256,234.743 121.009,235.449 120.611,236.082 120.082,236.611 119.449,237.009 118.743,237.256 118,237.34 117.257,237.256 116.551,237.009 115.918,236.611 115.389,236.082 114.991,235.449 114.744,234.743 114.66,234 114.744,233.257 114.991,232.551 115.389,231.918 115.918,231.389 116.551,230.991 117.257,230.744 118,230.66 118.743,230.744 119.449,230.991 120.082,231.389 120.611,231.918 121.009,232.551 121.256,233.257" stroke="#515960" fill="none" stroke-width="0.15"/>
+<line x1="112" y1="234" x2="113.7" y2="234" stroke="#202427" stroke-width="0.23"/>
+<line x1="122.3" y1="234" x2="124" y2="234" stroke="#202427" stroke-width="0.23"/>
+<line x1="118" y1="228" x2="118" y2="229.7" stroke="#202427" stroke-width="0.23"/>
+<line x1="118" y1="238.3" x2="118" y2="240" stroke="#202427" stroke-width="0.23"/>
+<text x="118" y="235" text-anchor="middle" font-size="2.7" fill="#202427" font-weight="bold">01</text>
+<text x="126" y="235" text-anchor="start" font-size="3.5" fill="#202427" font-weight="bold">ELEVACIÓN ARQUITECTÓNICA FRONTAL</text>
+<text x="126" y="239" text-anchor="start" font-size="2.4" fill="#5f6870">ESCALA 1:50</text>
+<rect x="508" y="45" width="188" height="146" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="508" y="45" width="188" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="511" y="49.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">LECTURA DE FACHADA</text>
+<text x="517" y="63" text-anchor="start" font-size="3.05" fill="#202427">01  Acceso principal jerarquizado con marquesina.</text>
+<text x="517" y="72" text-anchor="start" font-size="3.05" fill="#202427">02  Marco saliente en el vano de planta alta.</text>
+<text x="517" y="81" text-anchor="start" font-size="3.05" fill="#202427">03  Acento vertical con acabado tipo madera.</text>
+<text x="517" y="90" text-anchor="start" font-size="3.05" fill="#202427">04  Cancelería oscura y pretil corrido.</text>
+<rect x="522" y="140" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="522" y="146" text-anchor="middle" font-size="2.45" fill="#202427">0</text>
+<rect x="542" y="140" width="20" height="2" stroke="#202427" fill="#ffffff" stroke-width="0.18"/>
+<text x="542" y="146" text-anchor="middle" font-size="2.45" fill="#202427">1</text>
+<rect x="562" y="140" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="562" y="146" text-anchor="middle" font-size="2.45" fill="#202427">2</text>
+<rect x="582" y="140" width="20" height="2" stroke="#202427" fill="#ffffff" stroke-width="0.18"/>
+<text x="582" y="146" text-anchor="middle" font-size="2.45" fill="#202427">3</text>
+<rect x="602" y="140" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="602" y="146" text-anchor="middle" font-size="2.45" fill="#202427">4</text>
+<text x="622" y="146" text-anchor="middle" font-size="2.45" fill="#202427">5 m</text>
+<text x="517" y="166" text-anchor="start" font-size="2.9" fill="#202427">Alzado frontal a partir del modelo IFC.</text>
+<text x="517" y="171" text-anchor="start" font-size="2.9" fill="#202427">Acabados representados de forma esquemática.</text>
+<rect x="91" y="372.6" width="248" height="116.4" stroke="none" fill="#f8f7f4" stroke-width="0.24"/>
+<rect x="91" y="489" width="248" height="3.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="469.8" width="4" height="19.2" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="432.6" width="4" height="12.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="92.68" y="445.2" width="0.5" height="24.6" stroke="#396783" fill="#bdced9" stroke-width="0.2"/>
+<rect x="91" y="410.4" width="4" height="18.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="372.6" width="4" height="10.8" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="92.68" y="383.4" width="0.5" height="27" stroke="#396783" fill="#bdced9" stroke-width="0.2"/>
+<rect x="335" y="467.8" width="4" height="21.2" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="335" y="432.6" width="4" height="13.2" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="336.68" y="445.8" width="0.5" height="22" stroke="#396783" fill="#bdced9" stroke-width="0.2"/>
+<rect x="335" y="409" width="4" height="20" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="335" y="372.6" width="4" height="12.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="336.68" y="385" width="0.5" height="24" stroke="#396783" fill="#bdced9" stroke-width="0.2"/>
+<rect x="160.6" y="432.6" width="2.4" height="56.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="252" y="432.6" width="2.4" height="13.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="290" y="432.6" width="2.4" height="56.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="162.6" y="372.6" width="2.4" height="56.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="252.6" y="372.6" width="2.4" height="13.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="293.4" y="372.6" width="2.4" height="56.4" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="429" width="75.6" height="3.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="233" y="429" width="106" height="3.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="369" width="248" height="3.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="91" y="363" width="3.2" height="6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="335.8" y="363" width="3.2" height="6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="166.6" y="459" width="19.4" height="3.6" stroke="#515960" fill="#34383a" stroke-width="0.24"/>
+<rect x="225.2" y="485.667" width="5.6" height="3.333" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="219.6" y="482.333" width="5.6" height="6.667" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="214" y="479" width="5.6" height="10" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="208.4" y="475.667" width="5.6" height="13.333" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="202.8" y="472.333" width="5.6" height="16.667" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="197.2" y="469" width="5.6" height="20" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="191.6" y="465.667" width="5.6" height="23.333" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<rect x="186" y="462.333" width="5.6" height="26.667" stroke="#202427" fill="#b7b7b1" stroke-width="0.21"/>
+<line x1="186" y1="459" x2="186" y2="455.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="186" y1="455.667" x2="191.6" y2="455.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="191.6" y1="455.667" x2="191.6" y2="452.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="191.6" y1="452.333" x2="197.2" y2="452.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="197.2" y1="452.333" x2="197.2" y2="449" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="197.2" y1="449" x2="202.8" y2="449" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="202.8" y1="449" x2="202.8" y2="445.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="202.8" y1="445.667" x2="208.4" y2="445.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="208.4" y1="445.667" x2="208.4" y2="442.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="208.4" y1="442.333" x2="214" y2="442.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="214" y1="442.333" x2="214" y2="439" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="214" y1="439" x2="219.6" y2="439" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="219.6" y1="439" x2="219.6" y2="435.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="219.6" y1="435.667" x2="225.2" y2="435.667" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="225.2" y1="435.667" x2="225.2" y2="432.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="225.2" y1="432.333" x2="230.8" y2="432.333" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="230.8" y1="432.333" x2="230.8" y2="429" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="230.8" y1="429" x2="233" y2="429" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<line x1="233" y1="429" x2="233" y2="410.2" stroke="#396783" stroke-width="0.27" stroke-dasharray="1.4 1.1"/>
+<line x1="80" y1="492.6" x2="349.8" y2="492.6" stroke="#515960" stroke-width="0.4"/>
+<line x1="82" y1="489" x2="350" y2="489" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="348,487.3 352,487.3 350,489" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="354" y="490" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">±0.00 NPT PB</text>
+<line x1="132" y1="459" x2="174.2" y2="459" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="172.2,457.3 176.2,457.3 174.2,459" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="178.2" y="460" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+1.50 DESCANSO</text>
+<line x1="82" y1="429" x2="350" y2="429" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="348,427.3 352,427.3 350,429" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="354" y="430" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+3.00 NPT PA</text>
+<line x1="82" y1="369" x2="350" y2="369" stroke="#396783" stroke-width="0.2" stroke-dasharray="3 1.3"/>
+<polygon points="348,367.3 352,367.3 350,369" stroke="none" fill="#396783" stroke-width="0.23"/>
+<text x="354" y="370" text-anchor="start" font-size="2.75" fill="#396783" font-weight="bold">+6.00 CUBIERTA</text>
+<line x1="91" y1="492.6" x2="91" y2="504.6" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="89.9" y1="503.7" x2="92.1" y2="501.5" stroke="#202427" stroke-width="0.25"/>
+<line x1="339" y1="492.6" x2="339" y2="504.6" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="337.9" y1="503.7" x2="340.1" y2="501.5" stroke="#202427" stroke-width="0.25"/>
+<line x1="89.5" y1="502.6" x2="340.5" y2="502.6" stroke="#202427" stroke-width="0.16"/>
+<text x="215" y="501.35" text-anchor="middle" font-size="2.65" fill="#202427">12.40</text>
+<line x1="166.6" y1="429" x2="166.6" y2="409.8" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="165.5" y1="412.9" x2="167.7" y2="410.7" stroke="#202427" stroke-width="0.25"/>
+<line x1="233" y1="429" x2="233" y2="409.8" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="231.9" y1="412.9" x2="234.1" y2="410.7" stroke="#202427" stroke-width="0.25"/>
+<line x1="165.1" y1="411.8" x2="234.5" y2="411.8" stroke="#202427" stroke-width="0.16"/>
+<text x="199.8" y="410.55" text-anchor="middle" font-size="2.65" fill="#202427">3.32</text>
+<line x1="91" y1="429" x2="73" y2="429" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="73.9" y1="430.1" x2="76.1" y2="427.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="91" y1="489" x2="73" y2="489" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="73.9" y1="490.1" x2="76.1" y2="487.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="75" y1="427.5" x2="75" y2="490.5" stroke="#202427" stroke-width="0.16"/>
+<text x="73.7" y="461.862" text-anchor="start" font-size="2.65" fill="#202427" transform="rotate(-90 73.7 461.862)">3.00</text>
+<line x1="91" y1="369" x2="73" y2="369" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="73.9" y1="370.1" x2="76.1" y2="367.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="91" y1="429" x2="73" y2="429" stroke="#5f6870" stroke-width="0.14"/>
+<line x1="73.9" y1="430.1" x2="76.1" y2="427.9" stroke="#202427" stroke-width="0.25"/>
+<line x1="75" y1="367.5" x2="75" y2="430.5" stroke="#202427" stroke-width="0.16"/>
+<text x="73.7" y="401.862" text-anchor="start" font-size="2.65" fill="#202427" transform="rotate(-90 73.7 401.862)">3.00</text>
+<text x="126.2" y="467" text-anchor="middle" font-size="2.75" fill="#202427" font-weight="bold">ESTUDIO / PASO</text>
+<text x="310" y="467" text-anchor="middle" font-size="2.75" fill="#202427" font-weight="bold">LAVANDERÍA</text>
+<text x="126" y="400.2" text-anchor="middle" font-size="2.75" fill="#202427" font-weight="bold">DORMITORIO 3</text>
+<text x="241" y="424.6" text-anchor="start" font-size="2.6" fill="#202427" font-weight="bold">DESEMBARCO</text>
+<polygon points="87.3,520 87.192,520.957 86.874,521.866 86.362,522.681 85.681,523.362 84.866,523.874 83.957,524.192 83,524.3 82.043,524.192 81.134,523.874 80.319,523.362 79.638,522.681 79.126,521.866 78.808,520.957 78.7,520 78.808,519.043 79.126,518.134 79.638,517.319 80.319,516.638 81.134,516.126 82.043,515.808 83,515.7 83.957,515.808 84.866,516.126 85.681,516.638 86.362,517.319 86.874,518.134 87.192,519.043" stroke="#202427" fill="#ffffff" stroke-width="0.24"/>
+<polygon points="86.34,520 86.256,520.743 86.009,521.449 85.611,522.082 85.082,522.611 84.449,523.009 83.743,523.256 83,523.34 82.257,523.256 81.551,523.009 80.918,522.611 80.389,522.082 79.991,521.449 79.744,520.743 79.66,520 79.744,519.257 79.991,518.551 80.389,517.918 80.918,517.389 81.551,516.991 82.257,516.744 83,516.66 83.743,516.744 84.449,516.991 85.082,517.389 85.611,517.918 86.009,518.551 86.256,519.257" stroke="#515960" fill="none" stroke-width="0.15"/>
+<line x1="77" y1="520" x2="78.7" y2="520" stroke="#202427" stroke-width="0.23"/>
+<line x1="87.3" y1="520" x2="89" y2="520" stroke="#202427" stroke-width="0.23"/>
+<line x1="83" y1="514" x2="83" y2="515.7" stroke="#202427" stroke-width="0.23"/>
+<line x1="83" y1="524.3" x2="83" y2="526" stroke="#202427" stroke-width="0.23"/>
+<text x="83" y="521" text-anchor="middle" font-size="2.7" fill="#202427" font-weight="bold">02</text>
+<text x="91" y="521" text-anchor="start" font-size="3.5" fill="#202427" font-weight="bold">CORTE LONGITUDINAL A-A POR ESCALERA</text>
+<text x="91" y="525" text-anchor="start" font-size="2.4" fill="#5f6870">ESCALA 1:50</text>
+<rect x="490" y="335" width="206" height="190" stroke="#202427" fill="none" stroke-width="0.3"/>
+<rect x="490" y="335" width="206" height="6" stroke="#202427" fill="#eff1f1" stroke-width="0.21"/>
+<text x="493" y="339.25" text-anchor="start" font-size="2.65" fill="#202427" font-weight="bold">ESCALERA EN U</text>
+<text x="500" y="354" text-anchor="start" font-size="3.05" fill="#202427">Altura piso a piso  3.00 m</text>
+<text x="500" y="361" text-anchor="start" font-size="3.05" fill="#202427">18 contrahuellas en total, de aprox. 0.167 m</text>
+<text x="500" y="368" text-anchor="start" font-size="3.05" fill="#202427">Dos tramos con huellas de 0.28 m</text>
+<text x="500" y="375" text-anchor="start" font-size="3.05" fill="#202427">Ancho de cada tramo en el IFC  1.02 m</text>
+<text x="500" y="382" text-anchor="start" font-size="3.05" fill="#202427">Descanso intermedio  +1.50 m</text>
+<text x="500" y="389" text-anchor="start" font-size="3.05" fill="#202427">Hueco de entrepiso  2.57 × 3.32 m</text>
+<line x1="501" y1="405" x2="523" y2="405" stroke="#396783" stroke-width="0.37" stroke-dasharray="1.4 1.1"/>
+<text x="529" y="406" text-anchor="start" font-size="3" fill="#202427">Segundo tramo proyectado en el corte</text>
+<rect x="504" y="434" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="504" y="440" text-anchor="middle" font-size="2.45" fill="#202427">0</text>
+<rect x="524" y="434" width="20" height="2" stroke="#202427" fill="#ffffff" stroke-width="0.18"/>
+<text x="524" y="440" text-anchor="middle" font-size="2.45" fill="#202427">1</text>
+<rect x="544" y="434" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="544" y="440" text-anchor="middle" font-size="2.45" fill="#202427">2</text>
+<rect x="564" y="434" width="20" height="2" stroke="#202427" fill="#ffffff" stroke-width="0.18"/>
+<text x="564" y="440" text-anchor="middle" font-size="2.45" fill="#202427">3</text>
+<rect x="584" y="434" width="20" height="2" stroke="#202427" fill="#202427" stroke-width="0.18"/>
+<text x="584" y="440" text-anchor="middle" font-size="2.45" fill="#202427">4</text>
+<text x="604" y="440" text-anchor="middle" font-size="2.45" fill="#202427">5 m</text>
+<text x="500" y="470" text-anchor="start" font-size="3" fill="#202427">Verificar gálibo, ancho libre final, protección de bordes,</text>
+<text x="500" y="475.2" text-anchor="start" font-size="3" fill="#202427">estructura y requisitos aplicables con el proyecto</text>
+<text x="500" y="480.4" text-anchor="start" font-size="3" fill="#202427">desarrollado.</text>
+</svg>
