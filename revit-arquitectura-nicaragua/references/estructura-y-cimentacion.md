@@ -1,0 +1,22 @@
+# Coordinación de estructura y cimentación
+
+## Lee la planta, el modelo y los detalles
+
+- Identifica el RVT, la vista de trabajo, niveles, ejes, fases, vínculos y convenciones de la plantilla. Busca la planta de cimentación, los cuadros de columnas y zapatas y los cortes vigentes. Extrae marcas, familias, tipos, dimensiones, cotas y excentricidades directamente de esas fuentes. Reutiliza las familias estructurales aprobadas del proyecto.
+- Distingue columnas estructurales, columnas arquitectónicas y elementos de un vínculo. Si ya hay una columna arquitectónica, compárala con la estructural prevista antes de crear otra. Usa la categoría **Pilares/Columnas estructurales** para elementos resistentes y **Cimentación estructural** para zapatas cuando el diseño lo indique. La plantilla organiza el modelado; el plano o criterio estructural define el apoyo.
+- Una planta de arquitectura permite coordinar espacios y ejes. Si todavía no están definidos el tipo de cimentación, las dimensiones, las cotas de apoyo o el detalle, revisa el modelo y señala los faltantes que afectan la tarea. Puedes preparar una propuesta de coordinación identificada como conceptual cuando se solicite. El dimensionamiento, el refuerzo, los anclajes, la capacidad portante y los cambios en la ruta de cargas corresponden al responsable estructural.
+
+## Modela cada encuentro previsto
+
+1. Relaciona cada columna con el apoyo indicado. Puede ser una zapata aislada, un pedestal sobre la zapata, una cimentación compartida u otro apoyo definido en el proyecto. No deduzcas que a cada columna le corresponde una zapata aislada. Confirma el par por marca, eje y posición en planta. Respeta las excentricidades del detalle.
+2. Aplica niveles base y superior y desfases según los planos. Comprueba la elevación de la cara real del apoyo en la ubicación de la columna. Cuando hay pedestal, revisa columna–pedestal y pedestal–zapata por separado. Si el detalle pide una junta, placa, asiento, rebaje o empotramiento, incorpora esa condición solo si forma parte de lo que se pidió y está definida.
+3. Si la geometría y el método del proyecto lo permiten, usa las herramientas de Revit para adjuntar la base o limpiar una unión de geometría cuando corresponda. Primero comprueba el encuentro físico. Una unión gráfica puede cambiar qué elemento se recorta y no acredita continuidad ni capacidad estructural. Si editas una instancia, evita modificar su tipo y afectar el resto. Si el elemento pertenece a un vínculo o el MCP carece de la operación, señala esa limitación sin sustituirlo por un duplicado.
+4. Si se pidieron vigas, losas o columnas en varios pisos, comprueba también los extremos de vigas, los apoyos y las transiciones de nivel conforme a los detalles. Si el usuario pide un modelo analítico, verifica sus nodos y relaciones por separado, siempre que el conector pueda consultarlos.
+
+## Verificación antes de entregar
+
+- Para **cada apoyo intervenido**, revisa las piezas y sus IDs, su posición en planta y sus cotas o caras de encuentro. Una posición alineada en planta o unas cajas envolventes que se solapan no bastan para confirmar el contacto. Usa geometría real o cortes. Busca columnas suspendidas, apoyos faltantes, desfases, penetraciones no previstas y duplicados. Puedes agrupar las lecturas por ID.
+- Abre un corte representativo por tipo de encuentro y revisa aparte las excepciones. Una vista 3D con caja de sección puede ayudar a mostrar el conjunto. Si el MCP solo devuelve niveles o cajas envolventes y no permite corroborar el contacto real, registra **pendiente de comprobación geométrica** para esos apoyos.
+- Para una revisión de varios elementos, reporta **eje o marca | ID de columna y apoyo | cota o evidencia del encuentro | estado y acción**. Distingue arreglos verificados, piezas aún separadas y uniones que dependen de un detalle o de una herramienta. La revisión BIM comprueba la coordinación geométrica. La aprobación para obra requiere el criterio del profesional responsable.
+
+Referencias de Autodesk para Revit 2025: [colocación de pilares estructurales](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-StructEng/files/GUID-88B621A6-0A95-4BCD-9F21-3ADE585FE78E.htm), [zapatas aisladas](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-StructEng/files/GUID-032FE80B-E4C6-4CDD-9B27-162F29BCE344.htm) y [adjuntar la base de una columna](https://help.autodesk.com/cloudhelp/2025/ENU/RevitLT-ArchDes/files/GUID-5ED08D88-8A6B-4609-8E4C-E2C0E7AFB5E0.htm).
