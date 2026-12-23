@@ -8,6 +8,8 @@ Skill en español para trabajar con **Revit 2027 en Windows** desde **Codex** o 
 
 Anteproyecto revisado para un lote de 10 × 20 m. En planta baja, el recorrido enlaza el acceso con la cocina y el patio. En planta alta, la escalera llega al estar familiar, que comunica con el balcón sin pasar por un dormitorio.
 
+![Vista exterior de la casa revisada con balcón y acceso principal](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-fachada.png)
+
 ![Plantas amobladas de la vivienda con los recorridos principales en azul](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-vista-de-plantas.png)
 
 ![Corte horizontal del IFC que muestra la escalera, los dormitorios y el estar](docs/ejemplos/casa-10x20-revision/casa-10x20-distribucion-corte-interior.png)
