@@ -1,8 +1,27 @@
 # Revit Arquitectura Nicaragua
 
-Skill en español para trabajar con **Revit 2025** desde **Codex** o **Claude**. Parte de la planta, el modelo y las convenciones que ya usa el equipo. Sirve para modelar viviendas en 3D, coordinar zapatas y columnas, revisar láminas y cantidades, y consultar normativa aplicable en Nicaragua.
+Skill en español para trabajar con **Revit 2025 en Windows** desde **Codex** o **Claude**. Usa la planta, la plantilla y las familias del proyecto para modelar viviendas en 3D, comprobar encuentros entre zapatas y columnas, preparar documentación y consultar normativa nicaragüense.
 
-**Versión 1.3** · [Descargar el ZIP listo para instalar](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.3/revit-arquitectura-nicaragua-v1.3.zip) · [Ver versiones](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases)
+**Versión 1.3** · [Descargar el ZIP](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/download/v1.3/revit-arquitectura-nicaragua-v1.3.zip) · [Ver la última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest)
+
+## Empieza aquí
+
+1. **Instala la skill** en [Codex](#instalación-en-codex), [Claude Desktop o Cowork](#instalación-en-claude-desktop-y-cowork) o [Claude Code](#instalación-en-claude-code).
+2. **Conecta Revit** con un [servidor MCP compatible](#conecta-el-mcp-a-revit-2025) si quieres leer o modificar el modelo abierto. Puedes usar la skill para revisar archivos compartidos mientras preparas el conector.
+3. **Prueba primero la lectura.** Abre un RVT de prueba. Pídele al asistente que diga el nombre del modelo y sus niveles. Si responde con datos del archivo abierto, pasa a la [prueba de edición](#primera-prueba-con-tu-modelo).
+
+```mermaid
+flowchart LR
+    A[Skill de arquitectura] --> B[Codex o Claude]
+    B <-->|Consultas y ediciones| C[Conector MCP local]
+    C <-->|Modelo abierto| D[Revit 2025 en Windows]
+```
+
+| Si quieres… | Necesitas |
+| --- | --- |
+| Analizar un croquis, PDF o cuadro de áreas | La skill y el material compartido. |
+| Consultar niveles, elementos o parámetros del RVT abierto | La skill, Revit abierto y un MCP con lectura. |
+| Modelar en 3D o editar elementos del RVT | Un MCP con escritura y herramientas para las categorías y vistas que se necesitan. |
 
 ## Qué puedes pedirle
 
@@ -14,7 +33,7 @@ Skill en español para trabajar con **Revit 2025** desde **Codex** o **Claude**.
 | Preparar láminas y cantidades | Usa las vistas, convenciones y fases del modelo. Comprueba escalas, cuadros de áreas, categorías, unidades y alcance de los recuentos. |
 | Consultar requisitos en Nicaragua | Localiza la norma por municipio, uso y etapa. Cita la fuente, verifica su vigencia para el caso y señala qué datos siguen pendientes. |
 
-La **skill** aporta el flujo de trabajo. El **MCP** permite al asistente leer y editar la sesión de Revit. Con solo la skill puedes revisar planos, croquis y documentación que compartas. Para trabajar sobre el `.rvt` abierto, el MCP debe estar conectado, y la escritura depende de las herramientas y permisos habilitados.
+Para trabajar con el modelo, el asistente agrupa consultas compatibles y reutiliza los datos que siguen vigentes. Después de editar, lee los elementos afectados y comprueba lo solicitado. Si falta una comprobación, explica qué evidencia quedó pendiente.
 
 ## Instalación en Codex
 
@@ -93,23 +112,39 @@ Si ya existe una entrada válida para el conector, usa esa entrada. `codex mcp l
 
 Abre una **copia de trabajo** en Revit 2025. Empieza con una lectura y luego prueba una sola edición para distinguir problemas de conexión de problemas de permisos o de una herramienta específica.
 
-**Lectura**
+### 1. Lectura
 
 > Usa `revit-arquitectura-nicaragua` y el MCP de Revit. Identifica el documento abierto, los niveles y la vista activa. Lee únicamente lo necesario y deja el modelo sin editar.
 
-**Edición puntual**
+**Resultado esperado.** El asistente devuelve el nombre del modelo y datos que puedes contrastar en el navegador de proyectos. Si solo confirma que el conector está instalado, comprueba que haya accedido al RVT.
+
+### 2. Edición puntual
+
+Selecciona una puerta en Revit antes de enviar el mensaje.
 
 > Cambia únicamente el parámetro de instancia Comentarios de la puerta que tengo seleccionada a «Prueba MCP». Lee el valor después del cambio y dime el ID. No guardes ni sincronices.
 
 Comprueba el valor en **Propiedades → Comentarios** de la puerta. Para deshacer la prueba, usa **Ctrl+Z** en Revit tras comprobar que esa edición es la última operación.
 
-**De planta a 3D**
+## Ejemplos de trabajo en Revit
+
+### De planta a vivienda 3D
 
 > Usa la planta, la plantilla y las familias ya cargadas. Identifica qué está dibujado con líneas y qué son elementos BIM. Modela en 3D las partes del alcance que faltan y comprueba el volumen desde una vista isométrica. Enumera las partes que el conector dejó pendientes.
 
-**Columnas, pedestales y zapatas**
+**Cómo comprobarlo.** En la vista `{3D}` debe verse el volumen de las categorías modeladas. Selecciona un muro o una cubierta y revisa que Revit indique su categoría y tipo. Las líneas de la planta pueden conservarse como guías. [Flujo de modelado 3D](revit-arquitectura-nicaragua/references/arquitectura.md#modelado-3d-de-vivienda)
+
+### Columnas, pedestales y zapatas
 
 > Usa el plano estructural aprobado y la plantilla actual. Revisa cada apoyo por eje y nivel. Muéstrame en corte dónde queda una columna suspendida, desplazada o sin apoyo definido. Corrige solo los encuentros con cotas y detalles suficientes. Dame los IDs de los elementos verificados y los pendientes.
+
+**Cómo comprobarlo.** En planta, coteja el eje y la posición del apoyo. En corte, comprueba que la base de la columna llegue a la cara de apoyo indicada. Si hay pedestal, revisa columna–pedestal y pedestal–zapata. Una limpieza gráfica de la unión puede cambiar cómo se ve el encuentro. La revisión geométrica y la aprobación estructural son comprobaciones distintas. [Flujo de cimentación](revit-arquitectura-nicaragua/references/estructura-y-cimentacion.md)
+
+### Norma y expediente para una alcaldía
+
+> Revisa la planta de esta vivienda para trámite en [municipio]. Usa el plano y las cotas disponibles. Identifica cada requisito aplicable, el artículo o tabla, qué se pudo medir y qué dato debo confirmar con Urbanismo.
+
+**Resultado esperado.** Una lista de criterios vinculados al municipio, el uso y el alcance del proyecto, con fuente y estado de revisión. Las dimensiones de estructura y cimentación se toman del diseño aprobado por el profesional responsable. [Índice normativo de Nicaragua](revit-arquitectura-nicaragua/references/normativa-nicaragua.md)
 
 ## Solución de problemas
 
@@ -118,6 +153,7 @@ Comprueba el valor en **Propiedades → Comentarios** de la puerta. Para deshace
 | La skill no aparece | Verifica que `SKILL.md` y `references/` estén dentro de una sola carpeta `revit-arquitectura-nicaragua`. Comprueba que instalaste en el alcance correcto y abre una sesión nueva. En Claude, carga el ZIP de la publicación. |
 | La skill aparece pero el modelo no responde | Abre Revit con un proyecto cargado, revisa el estado del MCP y reinicia el cliente. Confirma en la conversación que aparecen las herramientas locales. Si hay varios modelos abiertos, identifica el objetivo por nombre. |
 | Puede leer pero no editar | Revisa el modo de solo lectura, los permisos del cliente, si el objeto pertenece a un vínculo y si el MCP expone la herramienta para esa categoría. |
+| Claude rechaza el ZIP | Descarga el archivo de **Assets** en la publicación. Si lo abres, la primera carpeta debe ser `revit-arquitectura-nicaragua/` y dentro debe estar `SKILL.md`. |
 | Se ven líneas en planta, pero no la casa en 3D | Consulta si existen muros, pisos y cubierta como elementos BIM. Si existen, revisa el encuadre, la caja de sección, la fase y la visibilidad de categorías en la vista. |
 | La columna y la zapata parecen alineadas pero siguen separadas | Comprueba las cotas de la base y de la cara real de apoyo en un corte, los desfases de instancia y si hay un pedestal previsto. |
 | Falta un criterio municipal o estructural | Revisa el [índice normativo](revit-arquitectura-nicaragua/references/normativa-nicaragua.md) o pide el plano estructural vigente. La comprobación geométrica del modelo no equivale a una aprobación para obra. |
@@ -135,4 +171,6 @@ revit-arquitectura-nicaragua/
     └── revit-mcp.md
 ```
 
-Para actualizar, descarga el ZIP de la publicación más reciente y vuelve a cargarlo en Claude o reemplaza la carpeta de la skill en la misma ubicación de Codex o Claude Code. Conserva la configuración del MCP si ya funciona.
+## Cómo actualizar
+
+Descarga el ZIP de la [última publicación](https://github.com/ZAyriaz28/revit-arquitectura-nicaragua/releases/latest). En Codex o Claude Code, sustituye la carpeta de la skill en la misma ubicación. En Claude Desktop o Cowork, usa la opción de actualización si aparece o desactiva la edición anterior y sube el ZIP nuevo. Abre una conversación nueva y repite la prueba de lectura. Conserva la configuración del MCP si ya funciona.
